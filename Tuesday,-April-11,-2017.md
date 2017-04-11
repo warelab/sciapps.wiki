@@ -32,4 +32,5 @@
   * Need to change the manual link in CyVerse user portal from ask to a page on SciApps (need direct link)
     * After requesting the service, it will be in pending status for a few minutes, refresh to see it in the list
     * sci_data folder is created but not shared with maizecode (could be shared with myself since I own two accounts?)
+    * The sharing information is not shown in DE (same with CoGe)
   * Anything else? 
