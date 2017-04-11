@@ -18,3 +18,9 @@
   * Just need documentation and systematic design
   * Might need to add new API end points depending on community inputs
     * Take the JBrowse-Galaxy use case to see whether we need to add new end points
+* TACC Workflow
+    * Use RNA-seq workflow as an example
+    * All apps run at TACC Stampede
+    * For job and workflow, outputs will be saved to sci_data
+      * Need to work with Tony to make sure sci_data is automatically linked to TACC's resource server 
+      * If not, set up a storage system (data.cyverse-cshl.org) at TACC (similar with data.sciapps.org)
