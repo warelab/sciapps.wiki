@@ -13,3 +13,8 @@
 * Duplicated history
   * Not sure why
   * Might be fixed by above changes
+* SciApps Web API
+  * Code is already in place
+  * Just need documentation and systematic design
+  * Might need to add new API end points depending on community inputs
+    * Take the JBrowse-Galaxy use case to see whether we need to add new end points
