@@ -24,3 +24,6 @@
     * For job and workflow, outputs will be saved to sci_data
       * Need to work with Tony to make sure sci_data is automatically linked to TACC's resource server 
       * If not, set up a storage system (data.cyverse-cshl.org) at TACC (similar with data.sciapps.org)
+* What will happen if user hasn't add 'SciApps' service?
+  * sci_data folder is not created
+  * Need to direct user to the tutorial page for adding the service
