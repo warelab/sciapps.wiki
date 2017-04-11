@@ -25,5 +25,11 @@
       * Need to work with Tony to make sure sci_data is automatically linked to TACC's resource server 
       * If not, set up a storage system (data.cyverse-cshl.org) at TACC (similar with data.sciapps.org)
 * What will happen if user hasn't add 'SciApps' service?
+  *
   * sci_data folder is not created
   * Need to direct user to the tutorial page for adding the service
+* Things not discussed
+  * Need to change the manual link in CyVerse user portal from ask to a page on SciApps (need direct link)
+    * After requesting the service, it will be in pending status for a few minutes, refresh to see it in the list
+    * sci_data folder is created but not shared with maizecode (could be shared with myself since I own two accounts?)
+  * Anything else? 
