@@ -34,3 +34,4 @@
     * sci_data folder is created but not shared with maizecode (could be shared with myself since I own two accounts?)
     * The sharing information is not shown in DE (same with CoGe)
   * Need to support direct link, which will resolve the tutorial link above!
+  * One minor issue is to speed up loading the front page
