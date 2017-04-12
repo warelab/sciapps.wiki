@@ -35,3 +35,4 @@
     * The sharing information is not shown in DE (same with CoGe)
   * Need to support direct link, which will resolve the tutorial link above!
   * One minor issue is to speed up loading the front page
+  * Add a refresh button for file browsing
