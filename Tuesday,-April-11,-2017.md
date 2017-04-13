@@ -36,3 +36,4 @@
   * Need to support direct link, which will resolve the tutorial link above!
   * One minor issue is to speed up loading the front page
   * Add a refresh button for file browsing
+  * Optimize bundle.js for fast loading?
