@@ -38,4 +38,4 @@
   * Add a refresh button for file browsing
   * Optimize bundle.js for fast loading?
   * Can we select the file (box) when click on the filename? I know, for folders, we want to open it
-  * Need to optimize outputs loading when click on job name (not necessary to talk to Agave if we are only listing defined outputs)
+  * Need to optimize outputs loading when clicking on job name (not necessary to talk to Agave if we are only listing defined outputs)
