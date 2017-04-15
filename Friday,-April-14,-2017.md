@@ -22,3 +22,7 @@
   * Just need documentation and systematic design
   * Might need to add new API end points depending on community inputs
     * Take the JBrowse-Galaxy use case to see whether we need to add new end points
+* Not discussed
+  * Remove credentials from repo
+  * Update queryGramene, Maker
+  * 
