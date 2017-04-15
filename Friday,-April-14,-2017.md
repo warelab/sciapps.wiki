@@ -25,4 +25,5 @@
 * Not discussed
   * Remove credentials from repo
   * Update queryGramene, Maker
-  * 
+  * Support job history checking for debugging
+  * Direct link no longer working for local version
