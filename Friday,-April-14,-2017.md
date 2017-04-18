@@ -27,4 +27,4 @@
   * Update queryGramene, Maker
   * Support job history checking for debugging
   * Direct link no longer working for local version
-  * Browse Data Store will freeze without logging in (should be a warning message?)
+  * Browse Data Store will default to public (to user if log in? and change user to home?)
