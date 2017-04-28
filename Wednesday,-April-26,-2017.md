@@ -39,3 +39,6 @@
   * Support job history checking for debugging
   * Direct link no longer working for local version
   * Browse Data Store will default to public (to user if log in? and change user to home?)
+  * Can only save a workflow that is newly built (can not save running workflow or loaded workflow)
+  * Files link not clickable
+  * Renaming workflow/changing description for private workflows
