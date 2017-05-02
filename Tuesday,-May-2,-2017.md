@@ -8,7 +8,6 @@
     * Need to (temporarily) disable 'Save' for running workflow
       * Because a running workflow will be saved as 'my_workflow' (default), when loaded, it will not load job history, not show job status on diagram. This could be related to the building workflow bug
       * Ideally, we should allow saving a running workflow? Output folders are not yet built for un-submitted jobs!
-      * Save workflow
       * Should we move 'workflow name' and 'workflow description' to a popup window when user click on save?
 
 * Old items
