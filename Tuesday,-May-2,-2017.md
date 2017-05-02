@@ -1,6 +1,14 @@
 * New items
+  * CyVerse Metadata hackathon
+    * How is UK passing metadata of input to output?
+    * API call to retrieve metadata without authentication (like Gramene, build our own metadata database)?
+    * Example workflows for Association and Annotation
+      * Can we add metadata to describe what tool will be used to visualize the outputs (JBrowser, Shiny then Manhattan-Plot or RNAseq)? The idea will be to generate the visualization link directly from the backend
+      * How do we pass taxon_id from inputs to outputs
+      * other metadata?
   * Rename workflow description
-  * Workflow name needs to be unique (popup window for rrror if user enter a non unique name)
+  * Add output description from Agave to display below diagram when clicked
+  * Workflow name needs to be unique (popup window for error if user enter a non unique name)
   * A popup window is shown when job is submitted (Job submitted successfully or failed!)
   * Support job history checking for debugging
   * Browse Data Store will default to public (to user if log in? and change user to home?)
