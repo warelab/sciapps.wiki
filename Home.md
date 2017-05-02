@@ -1,7 +1,7 @@
 Meeting minutes:
-* [Tuesday,-May-2,-2017](https://github.com/warelab/sciapps/wiki/Tuesday,-May-2,-2017)
-* [Wednesday,-April-26,-2017](https://github.com/warelab/sciapps/wiki/Wednesday,-April-26,-2017)
-* [Friday,-April-14,-2017](https://github.com/warelab/sciapps/wiki/Friday,-April-14,-2017)
-* [Tuesday,-April-11,-2017](https://github.com/warelab/sciapps/wiki/Tuesday,-April-11,-2017)
-* [Friday,-April-7,-2017](https://github.com/warelab/sciapps/wiki/Friday,-April-7,-2017)
-* [Thursday,-April-6,-2017](https://github.com/warelab/sciapps/wiki/Thursday,-April-6,-2017)
+* [May-2,-2017,-Tuesday](https://github.com/warelab/sciapps/wiki/May-2,-2017,-Tuesday)
+* [April-26,-2017,-Wednesday](https://github.com/warelab/sciapps/wiki/April-26,-2017,-Wednesday)
+* [April-14,-2017,-Friday](https://github.com/warelab/sciapps/wiki/April-14,-2017,-Friday)
+* [April-11,-2017,-Tuesday](https://github.com/warelab/sciapps/wiki/April-11,-2017,-Tuesday)
+* [April-7,-2017,-Tuesday](https://github.com/warelab/sciapps/wiki/April-7,-2017,-Tuesday)
+* [April-6,-2017,-Thursday](https://github.com/warelab/sciapps/wiki/April-6,-2017,-Thursday)
