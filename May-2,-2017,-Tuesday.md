@@ -6,6 +6,10 @@
       * Can we add metadata to describe what tool will be used to visualize the outputs (JBrowser, Shiny then Manhattan-Plot or RNAseq)? The idea will be to generate the visualization link directly from the backend
       * How do we pass taxon_id from inputs to outputs
       * other metadata?
+  * Authentication issue
+    * Looks like user has to refresh browser to show they have been logged out
+    * If don't, they can not save workflow, launch job, ...
+    * Ideally, we need to log them out automatically 
   * Rename workflow description
   * Add output description from Agave to display below diagram when clicked
   * Workflow name needs to be unique (popup window for error if user enter a non unique name)
