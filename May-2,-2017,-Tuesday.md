@@ -9,7 +9,7 @@
   * Authentication issue
     * Looks like user has to refresh browser to show they have been logged out
     * If don't, they can not save workflow, launch job, ...
-    * Ideally, we need to log them out automatically 
+    * To make it possible for user to construct workflow with long running jobs, we probably need to make it logged in as long as possible: 72 hours? 
   * Rename workflow description
   * Add output description from Agave to display below diagram when clicked
   * Workflow name needs to be unique (popup window for error if user enter a non unique name)
