@@ -24,7 +24,7 @@
 
 * Old items
   * Working on setting archive as false (Postponed)
-  * Need to figure out why PCA is not running
+  * Need to figure out why PCA is not running (Resolved, somehow this private is set to run on 01, the public system, also PCA.R has access limitation for running as a private app)
     * jobs-history 3438421142804753945-242ac115-0001-007
     * Job accepted and queued for submission.
     * Input staging is current paused waiting for a system containing input data to become available. If the system becomes available again within 7 days, this job will resume staging. After 7 days it will be killed.
