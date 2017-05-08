@@ -1,4 +1,4 @@
-* Old items
+* Ongoing
   * CyVerse Metadata hackathon
     * Using COPO for entering metadata?
   * Authentication issue
