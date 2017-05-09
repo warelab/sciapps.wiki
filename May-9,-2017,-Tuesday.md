@@ -6,9 +6,15 @@
     * If don't, they can not save workflow, launch job? ...
     * To make it possible for user to construct workflow with long running jobs, we probably need to make it logged in as long as possible: 72 hours? We still need to log them out automatically to make things less confusing (looks like they can still launch job but history will stay gray)
   * Add output description from Agave to display below diagram when clicked
+    * More about calling CyVerse API for metadata
+    * For MaizeCODE, data need to be saved in the community folder, submit to SRA, then select for analysis. So that data and metadata are kept in the same path. Not sure whether its OK to move the folder without disrupting metadata
+    * Metadata is associated with inputs, click to load it. Call CyVerse metadata API for the first time. A different UUID than Agave is used. UUID might be changed if folder is moved 
   * Workflow name needs to be unique (popup window for error if user enter a non unique name)
+    * "Please choose a unique name" popup window
   * A popup window is shown when job is submitted (Job submitted successfully or failed!)
-  * Support job history checking for debugging
+    * After the popup for confirming job submission
+  * Support job history checking for debugging (postpone)
+    * Not supported by the perl SDK for now
   * Browse Data Store will default to public (to user if log in? and change user to home?)
   * Can only save a workflow that is newly built (can not save running workflow or loaded workflow)
     * Need to (temporarily) disable 'Save' for running workflow
