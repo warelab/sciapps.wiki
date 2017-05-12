@@ -47,3 +47,8 @@
   * Just need documentation and systematic design
   * Might need to add new API end points depending on community inputs
     * Take the JBrowse-Galaxy use case to see whether we need to add new end points
+
+* Not discussed
+  * How do we sort workflows in my_workflow?
+    * Add creation time, last modification time?
+    * Support sorting by both time and name?
