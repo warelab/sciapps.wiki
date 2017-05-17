@@ -14,6 +14,8 @@
   * Database rebuilt after updates
     * Need instructions to dump and reload old contents (if possible, depends on specific schema modifications) 
   * CSS updates
+  * Added usage for job, and workflow, and workflow creation time (add to my workflow?), and last modification time (not meaningful)
+    * Sort my workflow by name or creation time (postpone)
 * Discussed
   * CyVerse Metadata hackathon
     * Using COPO for entering metadata?
