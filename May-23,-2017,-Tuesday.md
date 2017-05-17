@@ -1,0 +1,16 @@
+* Archiving false is a must
+  * Even if we archive the results to the same cluster and mount it to the web server
+  * Agave will still try to copy the data back to TACC then to CSHL cluster!
+* Archiving false
+  * Not much code change on javascript
+  * Dancer code change (lib/iPC/SciApps.pm)
+  * Manual copying results once job is done
+  * Routine cleaning up cluster is needed (72 hrs, use Agave or work with Peter)
+* First step of the MaizeCode workflow (RNAseq, ChipSeq)
+  * Create a private app to move data from CyVerse resource server at CSHL to cluster
+  * Rename inputs as fixed default output names (ref, R1, R2 etc)
+  * Run workflow as usual
+* TACC
+  * List output through Agave file URL? Token?
+  * First step is not necessary (Ask Tony to set up TACC resource server?)
+  * Archiving false still good (need to think about how to delete it)
