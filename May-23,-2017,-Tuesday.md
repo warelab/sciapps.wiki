@@ -7,6 +7,9 @@
   * Manual copying results once job is done
   * Routine cleaning up cluster is needed (72 hrs, use Agave or work with Peter)
 * First step of the MaizeCode workflow (RNAseq, ChipSeq)
+  * A better idea is to provide inputs with the same names (on halcott) but only with path to the resource server?
+    * The wrapper script of the first app will check file size then use icommands to move the input data
+    * No need to create a separate app ! (and the path can still be accessible with some tricks?)
   * Create a private app to move data from CyVerse resource server at CSHL to cluster
   * Rename inputs as fixed default output names (ref, R1, R2 etc)
   * Run workflow as usual
