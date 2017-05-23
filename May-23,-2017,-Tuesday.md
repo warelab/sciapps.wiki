@@ -17,3 +17,7 @@
   * List output through Agave file URL? Token?
   * First step is not necessary (Ask Tony to set up TACC resource server?)
   * Archiving false still good (need to think about how to delete it)
+* Live workflow - How do we go back and load the diagram after moving away from the submit forms?
+  * Now already supporting check history of each job
+  * Maybe the more generalized question is how to associate running jobs and workflows with user
+    * For jobs, its easier since each one already has a job name
