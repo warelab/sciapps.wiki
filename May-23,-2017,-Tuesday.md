@@ -21,3 +21,5 @@
   * Now already supporting check history of each job
   * Maybe the more generalized question is how to associate running jobs and workflows with user
     * For jobs, its easier since each one already has a job name
+* Bug
+  * Black color is shown when job is queued, archiving, and other status?
