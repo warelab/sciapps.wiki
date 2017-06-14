@@ -16,3 +16,6 @@
       * m_trait.txt --> trait_output_m_trait.txt
       * Then m_trait.txt can be a variable so that it won't be replaced if brought together from two jobs using the same app
       * Diagram and History panel can choose to display the name without output id
+* Support all Agave apps
+  * Under beta?
+  * Host no app json but load from Agave
