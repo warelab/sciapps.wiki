@@ -18,4 +18,3 @@
       * Diagram and History panel can choose to display the name without output id
 * Support all Agave apps
   * Under beta?
-  * Host no app json but load from Agave
