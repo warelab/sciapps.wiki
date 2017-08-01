@@ -3,8 +3,11 @@
     * Job history can still be checked from the history panel so its not a big problem
     * Workflow needs to be saved after completion
       * Select the completed jobs and rebuild the workflow
-    * For live diagram, maybe we can display the workflow link in the top nav bar (under workflow)
-      * Name can be the temporary workflow name + time?
+    * For live diagram, maybe we can display the workflow link (under user workflow)
+      * Add a status column to distinguish completed vs running
+      * Initial status of the workflow will determine the color of the nodes in workflow diagram
+      * For running workflow, name can be the workflow name + time, if starting from a saved workflow
+      * For running workflow, name can be temporary name + time, if starting from a group of jobs
       * Also it seems there is a bug for updating the live diagram when the diagram is closed and reopened
 * Building workflows explicitly
   * Shall we allow user to build workflow before executing any jobs
