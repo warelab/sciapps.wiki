@@ -1,0 +1,2 @@
+* Check notes on [June 13, 2017](https://github.com/warelab/sciapps/wiki/June-13,-2017,-Tuesday) regarding Workflow Diagram Improvement, especially for live workflow
+* Check notes on [May 23, 2017](https://github.com/warelab/sciapps/wiki/May-23,-2017,-Tuesday) regarding First step of the MaizeCode workflow
