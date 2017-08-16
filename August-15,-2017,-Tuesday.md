@@ -8,3 +8,6 @@
   * Archive everything back to sci_data folder?
   * Is it easier on Jetstream/Amazon than Stampede/TACC?
   * Or shall we give up on all archiving optimizations?
+* Regarding email address (not discussed)
+  * Since we already asked user to log in, we can use their email address associated with CyVerse?
+  * This will simply the app form!
