@@ -14,3 +14,4 @@
     * Adding following status to the job for speeding up loading the status page
        * "Trying to submit"    
   * Output URL bugs, development priority
+  * Add a direct link to workflows?
