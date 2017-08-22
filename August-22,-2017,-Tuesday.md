@@ -13,3 +13,4 @@
     * Try three times with an interval of 3 minutes
     * Adding following status to the job for speeding up loading the status page
        * "Trying to submit"    
+  * Output URL bugs, development priority
