@@ -6,7 +6,7 @@
      * URL from agave for defined outputs?
      * How do we make archiving decision automatically based on app?
      * Is it possible to optimize archiving? e.g. leave intermediate results on Stampede
-     * Need to run as lwang or luj (or add maizecode), can we set up a cron job to clean the work folder?
+     * Need to add maizecode to TACC and iPlant allocation, can we set up a cron job to clean the work folder?
         * Best to keep a separate version at de.sciapps.org
 * Other questions
   * Can we remove the email field from the app form? If we can get email from login user
