@@ -3,7 +3,7 @@
   * Making job folder public: files-pems-update -u public -p READ -S data.iplantcollaborative.org maizecode/data/
   * Changing Diagram and Right panel URL: https://agave.iplantc.org/files/v2/download/maizecode/system/data.iplantcollaborative.org/maizecode/data/
   * Future improvements
-    * Delete everything after workflow done
+    * Manual archiving and delete everything after workflow done
     * Use user instead of maizecode to run the public app on Stampede?
 * Completed on dev1
   * Remove the email field from the app form and changed it to notification button (Yes or No)
