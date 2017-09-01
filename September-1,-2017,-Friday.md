@@ -1,5 +1,9 @@
 * Create a branch for archiving back to Data Store
   * Mainly for supporting RNAseq and Chipseq workflows
+  * Use Agave for archiving (no pipelining)
+    * Tacc will resolve the issue for not looking for local copy?
+    * Is there a way to tell Agave to not to move the data to TACC?
+    * We need to set a cron job if using pipelining
   * May put it on production if the paper gets out
   * Need to change output url with Agave links (folder needs to be public through Agave)
   * Need to sort out how to power Shinny app and BioDalliance 
