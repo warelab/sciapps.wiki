@@ -1,5 +1,5 @@
 Meeting minutes:
-* [September 1, 2017, Friday](https://github.com/warelab/sciapps/wiki/August-29,-2017,-Friday)
+* [September 1, 2017, Friday](https://github.com/warelab/sciapps/wiki/September-1,-2017,-Friday)
 * [August 29, 2017, Tuesday](https://github.com/warelab/sciapps/wiki/August-29,-2017,-Tuesday)
 * [August 22, 2017, Tuesday](https://github.com/warelab/sciapps/wiki/August-22,-2017,-Tuesday)
 * [August 15, 2017, Tuesday](https://github.com/warelab/sciapps/wiki/August-15,-2017,-Tuesday)
