@@ -4,6 +4,14 @@
     * Tacc will resolve the issue for not looking for local copy?
     * Is there a way to tell Agave to not to move the data to TACC?
     * We need to set a cron job if using pipelining
+  * Use Agave for authentication?
+    * So user can run with their own user name
+    * How to authenticate to both Agave and CyVerse?
+  * Remove 'public' and data (top menu) to reduce dependency on local servers
+    * For CSHL, could we put data on wildcat, then mount to halcott, brie, brie7?
+      * Would data page browsing be slow? or will it break hd5ai?
+      * Would computing be slow?
+      * This will allow us to process Sorghum data
   * May put it on production if the paper gets out
   * Need to change output url with Agave links (folder needs to be public through Agave)
   * Need to sort out how to power Shinny app and BioDalliance 
