@@ -6,6 +6,7 @@
     * We need to set a cron job if using pipelining
   * Use Agave for authentication?
     * So user can run with their own user name
+    * Limit to public app and users own private app
     * How to authenticate to both Agave and CyVerse?
   * Remove 'public' and data (top menu) to reduce dependency on local servers
     * For CSHL, could we put data on wildcat, then mount to halcott, brie, brie7?
