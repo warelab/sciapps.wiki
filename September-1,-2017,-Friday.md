@@ -9,6 +9,7 @@
     * Limit to public app and users own private app
     * How to authenticate to both Agave and CyVerse?
     * When loading workflow, need to check permission on jobs and results? Need to re-design database for storing workflow? Maybe its a bad idea to store them?
+      * Can always give permission to maizecode for all jobs so user can load workflow on SciApps?
   * Remove 'public' and data (top menu) to reduce dependency on local servers
     * For CSHL, could we put data on wildcat, then mount to halcott, brie, brie7?
       * Would data page browsing be slow? or will it break hd5ai?
