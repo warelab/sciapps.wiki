@@ -3,11 +3,12 @@
   * Use Agave for archiving (no pipelining)
     * Tacc will resolve the issue for not looking for local copy?
     * Is there a way to tell Agave to not to move the data to TACC?
-    * We need to set a cron job if using pipelining
+    * We need to set a cron job if using pipelining't 
   * Use Agave for authentication?
     * So user can run with their own user name
     * Limit to public app and users own private app
     * How to authenticate to both Agave and CyVerse?
+    * When loading workflow, need to check permission on jobs and results? Need to re-design database for storing workflow? Maybe its a bad idea to store them?
   * Remove 'public' and data (top menu) to reduce dependency on local servers
     * For CSHL, could we put data on wildcat, then mount to halcott, brie, brie7?
       * Would data page browsing be slow? or will it break hd5ai?
