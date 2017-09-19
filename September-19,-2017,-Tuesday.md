@@ -8,6 +8,7 @@
   * [example_data to brie, brebiou, and halcott](https://github.com/warelab/sciapps/issues/80)
   * [Can drag and drop link be different with click?](https://github.com/warelab/sciapps/issues/81)
   * [can h5ai hide hidden folder?](https://github.com/warelab/sciapps/issues/82)
+  * [Diagram is responding to the last one if concurrently running more than one workflow](https://github.com/warelab/sciapps/issues/83)
   * SSL certificate will expire in 90 days, it gets automatically renewed on halcott but not on brebiou due to Apache setup?
 * Changes for the federation version
   * Mounted wildcat to brie7, ascutney, halcott, brie, and brebiou
