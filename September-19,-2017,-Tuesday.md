@@ -17,7 +17,7 @@
     * example_data is no longer needed to be held on web server
     * Results, inputs and all binaries will be available in the right panel (or through link) immediately after launching 
       * The link won't appear until completion, which is good
-      * Its possible to get the link to the results folder from the output file link (is this good or bad?)
+      * Its possible to get the link to the results folder from the output file link ([Is this GOOD?](https://github.com/warelab/sciapps/issues/84)?)
   * Completely adopted pipelining idea
     * Avoid unnecessary data transfer for running automated workflows
     * Avoid unnecessary data transfer when building workflow (need to adopt the drag and drop idea)
