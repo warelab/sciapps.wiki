@@ -4,7 +4,16 @@
     * Check job status
     * Submit next job
 * Issues
-  * [When to replace public workflow link with build workflow link](https://github.com/warelab/sciapps/issues/79)
+  * [When to replace public workflow link with build workflow link?](https://github.com/warelab/sciapps/issues/79)
   * [example_data to brie, brebiou, and halcott](https://github.com/warelab/sciapps/issues/80)
   * [Can drag and drop link be different with click?](https://github.com/warelab/sciapps/issues/81)
   * [can h5ai hide hidden folder?](https://github.com/warelab/sciapps/issues/82)
+* Changes for the federation version
+  * Mounted wildcat to brie7, ascutney, halcott, brie, and brebiou
+    * Archiving is no longer needed
+    * files-import is no longer needed to bring data to web server
+    * example_data is no longer needed to be held on web server
+    * Results, inputs and all binaries will be available in the right panel (or through link) immediately after being staged
+  * Completely adopted pipelining idea
+    * Avoid unnecessary data transfer for running automated workflows
+    * Avoid unnecessary data transfer when building workflow (need to adopt the drag and drop idea)
