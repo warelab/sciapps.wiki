@@ -15,7 +15,7 @@
     * Archiving is no longer needed
     * files-import is no longer needed to bring data to web server
     * example_data is no longer needed to be held on web server
-    * Results, inputs and all binaries will be available in the right panel (or through link) immediately after being staged
+    * Results, inputs and all binaries will be available in the right panel (or through link) immediately after job completion (not after staging), which is good
   * Completely adopted pipelining idea
     * Avoid unnecessary data transfer for running automated workflows
     * Avoid unnecessary data transfer when building workflow (need to adopt the drag and drop idea)
