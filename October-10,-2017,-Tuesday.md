@@ -31,5 +31,4 @@
     * Re-run analysis will load the public app with associated inputs (assuming public app and private app are consistent on interface)
   * Drawback: do we still need to test whether individual public app is working or not?
 
-*
 
