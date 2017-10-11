@@ -16,7 +16,7 @@
       * Modify wrapper script to gunzip and run on TACC
       * Share with maizecode
     * Build the workflow?
-  * Make public
+  * Make public (or share the workflow with users logged into SciApps?)
     * Make all apps public
     * Re-run all analysis to create new workflow json
     * Make all jobs and results public
