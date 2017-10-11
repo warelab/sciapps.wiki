@@ -18,7 +18,7 @@
     * Build the workflow?
   * Make public (or share the workflow with users logged into SciApps?)
     * Make all apps public
-    * Re-run all analysis to create new workflow json
+    * Re-run all analysis to create new workflow json (or ask user to use DE instead?)
     * Make all jobs and results public
 
 * Alternatively we can convert with following steps
