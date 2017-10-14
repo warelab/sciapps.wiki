@@ -3,6 +3,7 @@
   * We will use this for workshop
   * Add checking for data size pulled from CyVerse
     * For file bigger than 1.9 GB, display 'File size is over the limit (1.9 GB), please use the community version of SciApps: de.sciapps.org'
+    * How about folder size?
 
 * Conversion of apps from main version to community version
   * Build workflow from the main version
