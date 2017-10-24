@@ -1,3 +1,8 @@
+* Upgrade the local version (master branch)
+  * Upgrade to MySQL
+  * Upgrade sciapps.org to master branch
+    * Re-run public workflow
+    * Remove results2 folder (temporarily created for archiving) 
 * Optimizing the community version
   * No response when log in, need to wait for a while, then click on 'Login' multiple times
     * Is the reason that all apps (private and public) are pulling from Agave?
