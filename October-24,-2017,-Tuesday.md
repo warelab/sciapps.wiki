@@ -25,3 +25,8 @@
     * Add page support? Ignore for now
   * Login optimization
     * Can we enable 'return' key'?
+  * Other issues
+    * Inputs can not be accessed from the diagram no matter its public or not 
+    * To be accessible
+      * It has to be 'readable' by the world through Agave
+      * It can not be a directory
