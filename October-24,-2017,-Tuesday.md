@@ -23,3 +23,5 @@
     * Change 'CyVerseSharedData' to 'shared'
     * Change 'archivedJobs' to 'recentJobs'
     * Add page support? Ignore for now
+  * Login optimization
+    * Can we enable 'return' key'?
