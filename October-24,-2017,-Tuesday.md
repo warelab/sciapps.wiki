@@ -26,7 +26,9 @@
   * Login optimization
     * Can we enable 'return' key'?
   * Other issues
-    * Inputs can not be accessed from the diagram no matter its public or not 
-    * To be accessible
+    * Inputs can not be accessed from the diagram no matter its public or not, to be accessible
       * It has to be 'readable' by the world through Agave (do we want to do it? probably not)
       * It can not be a directory
+    * User will be logged out after 4 hours
+      * Can we renew the token in the backend?
+      * Otherwise how do we save a long running workflow?
