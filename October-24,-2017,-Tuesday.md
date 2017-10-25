@@ -28,5 +28,5 @@
   * Other issues
     * Inputs can not be accessed from the diagram no matter its public or not 
     * To be accessible
-      * It has to be 'readable' by the world through Agave
+      * It has to be 'readable' by the world through Agave (do we want to do it? probably not)
       * It can not be a directory
