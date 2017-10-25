@@ -32,3 +32,12 @@
     * User will be logged out after 4 hours
       * Can we renew the token in the backend?
       * Otherwise how do we save a long running workflow?
+  * Relax the requirements on fixed output names
+    * How about adding output id as prefix? e.g. add 'bwa-index-out' to sorghum.tar.gz as bwa-index-out.sorghum.tar.gz?
+      * id is unique in identifying output from the results folder
+    * This will resolve the collapsing issue and make workflow more generic, e.g. tools take prefix as parameter
+    * Prefix needs to be added to the wrapper script: rename 's/^/bwa-index-out./' *
+    * Given bwa-index-out, workflow needs to find bwa-index-out.sorghum.tar.gz and supply it to the next step
+    * Challenge is how do we display it? We need to reconstruct the file name! Maybe we can save it in the workflow json
+      * Since name can change but output id is fixed
+      * Re-run the workflow with different data, we will need to map from bwa-index-out.sorghum.tar.gz to bwa-index-out?
