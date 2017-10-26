@@ -1,6 +1,7 @@
 * Upgrade the local version (master branch)
   * Upgrade to MySQL
   * Upgrade sciapps.org to master branch
+    * Remove gzip from maker since we are not archiving any more
     * Re-run public workflow
     * Remove results2 folder (temporarily created for archiving) 
 * Optimizing the community version
