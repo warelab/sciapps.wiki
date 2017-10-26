@@ -2,7 +2,10 @@
   * Upgrade to MySQL
   * Upgrade sciapps.org to master branch
     * Remove gzip from maker since we are not archiving any more
-    * Re-run public workflow
+    * Remove MaizeCode and SorghumDB from production (Just the type line?)
+    * Remove Beta apps?
+    * Change lib/iPC/SciApps.pm line 206: $result=browse_ils($path, $datastore_system, $datastore_homepath);
+    * Re-run public workflows, save jsons and update them
     * Remove results2 folder (temporarily created for archiving) 
 * Optimizing the community version
   * No response when log in, need to wait for a while, then click on 'Login' multiple times
