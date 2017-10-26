@@ -7,6 +7,7 @@
     * Change lib/iPC/SciApps.pm line 206: $result=browse_ils($path, $datastore_system, $datastore_homepath);
     * Re-run public workflows, save jsons and update them
     * Remove results2 folder (temporarily created for archiving) 
+    * Remove VCFvalidator (consider releasing on the Community version)
 * Optimizing the community version
   * No response when log in, need to wait for a while, then click on 'Login' multiple times
     * Is the reason that all apps (private and public) are pulling from Agave?
