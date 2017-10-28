@@ -7,6 +7,17 @@
   * This is compatible with the workflow built with enforced filenames
 * Still need to think about how to relax on enforcement that makes workflow completely reproducible
   * One idea is to use job_id.output_id.filename
-  * job_id helps resolving replicates, it can be know from folder name at run time
-  * out_is is captured by workflow json so filename can be variable
+    * job_id helps resolving replicates, it can be retrieved from folder name at run time
+    * out_id is captured by workflow json so filename can be variable
+  * Or we can try job_id/output_id/filename(folder name)
+    * In the wrapper script, this is doable
+    * When job is submitted, we can decode this in the backend
+    * New job will take the folder not just filename?
+  * Or we try just output_id/filename
+    * Wrapper script can easily code this
+    * Workflow json captures both output_id and filename (for display)
+    * output_id mapping to filename is one to one
+    * We can still display filename on right column and on diagram
+    * But we code output_id into the path
+    * We rely on user to resolve collapsing filenames
   
