@@ -14,12 +14,12 @@
     * When job is submitted, we can decode this in the backend
     * New job will take the folder not just filename?
   * Or we try just output_id/filename
-    * Wrapper script can easily code this by 'mkdir output_id',the 'mv $filename output_id/.'
+    * Wrapper script can easily code this by 'mkdir output_id',then 'mv $filename output_id/.'
     * Workflow json captures just output_id, and display it on history and diagram
     * Wrapper script access input as $(ls $output_id) instead of $output_id to recover real input
       * Disadvantage: make this not compatible with other apps 
       * If user pass folder as input and didn't add output_id layer, the downstream app will fail 
-      * So its better to handle it at workflow code?
+      * So its better to handle it at workflow code level?
     * We don't even need to change workflow code if we set default_name=output_id
       * Do we really need to do this since we are mapping backwards now?
     * We still rely on user to resolve collapsing filenames
