@@ -23,7 +23,7 @@
     * We don't even need to change workflow code if we set default_name=output_id
       * Do we really need to do this since we are mapping backwards now?
     * We still rely on user to resolve collapsing filenames
-      * Maybe we should combine those apps into super apps
+      * To avoid it, we need to add job_id, e.g. output_id-job_id/filename
   * Or we just create output_id.tar with 'tar -cf $filename'
     * This is easy to do in wrapper script to create the tar file
     * how to get $filename from output_id.tar and how to deal with collapsing?
@@ -33,4 +33,4 @@
         * q=$(tar -tf output_id.tar)
         * bb=(${q//// })
         * filename=${bb[0]}
-      * To deal with collapsing, we have to add job_id to the tar file (job_id.output_id.tar)
+      * To deal with collapsing, we have to add job_id to the tar file (output_id-job_id.tar)
