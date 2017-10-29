@@ -1,10 +1,10 @@
 * Upgrade the local version (master branch)
   * Upgrade to MySQL
   * Upgrade sciapps.org to master branch
-    * Remove gzip from maker since we are not archiving any more
-    * Remove MaizeCode and SorghumDB from production (Just the type line?)
+    * Done: Remove gzip from maker since we are not archiving any more
+    * Done: Remove MaizeCode and SorghumDB from production (Just the type line?)
     * Remove Beta apps?
-    * Change lib/iPC/SciApps.pm line 206: $result=browse_ils($path, $datastore_system, $datastore_homepath);
+    * Done: Change lib/iPC/SciApps.pm line 206: $result=browse_ils($path, $datastore_system, $datastore_homepath);
     * Re-run public workflows, save jsons and update them
     * Remove results2 folder (temporarily created for archiving) 
     * Remove VCFvalidator (consider releasing on the Community version)
