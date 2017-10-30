@@ -5,10 +5,11 @@
     * Done: Remove MaizeCode and SorghumDB from production (Just the type line?)
     * Done: Remove Beta apps from agaveAppList.json
     * Done: Change lib/iPC/SciApps.pm line 206: $result=browse_ils($path, $datastore_system, $datastore_homepath);
-    * Update instructions for MySQL
-    * Re-run public workflows, save jsons and update them
+    * Done: Re-run public workflows, save jsons and update them
+    * Revise tutorial in CyVerse Learning Center with PCA based workflow and use CloudStructure as extension?
     * Remove results2 folder (temporarily created for archiving) 
-    * Remove VCFvalidator (consider releasing on the Community version)
+    * Done: Not added: Remove VCFvalidator (consider releasing on the Community version)
+    * Not need since we will distribute the version with SQLite: Update instructions for MySQL
 * Optimizing the community version
   * No response when log in, need to wait for a while, then click on 'Login' multiple times
     * Is the reason that all apps (private and public) are pulling from Agave?
