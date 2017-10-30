@@ -6,8 +6,8 @@
     * Done: Remove Beta apps from agaveAppList.json
     * Done: Change lib/iPC/SciApps.pm line 206: $result=browse_ils($path, $datastore_system, $datastore_homepath);
     * Done: Re-run public workflows, save jsons and update them
-    * Revise tutorial in CyVerse Learning Center with PCA based workflow and use CloudStructure as extension?
-    * Remove results2 folder (temporarily created for archiving) 
+    * Done: Revise tutorial in CyVerse Learning Center with PCA based workflow
+    * Done: Remove results2 folder (temporarily created for archiving) 
     * Done: Not added: Remove VCFvalidator (consider releasing on the Community version)
     * Not need since we will distribute the version with SQLite: Update instructions for MySQL
 * Optimizing the community version
