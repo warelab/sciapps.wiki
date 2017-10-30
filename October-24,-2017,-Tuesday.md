@@ -9,6 +9,7 @@
     * Done: Revise tutorial in CyVerse Learning Center with PCA based workflow
     * Done: Remove results2 folder (temporarily created for archiving) 
     * Done: Not added: Remove VCFvalidator (consider releasing on the Community version)
+    * Done: Update manuscript and suppl. for taking the new association workflow
     * Not need since we will distribute the version with SQLite: Update instructions for MySQL
 * Optimizing the community version
   * No response when log in, need to wait for a while, then click on 'Login' multiple times
