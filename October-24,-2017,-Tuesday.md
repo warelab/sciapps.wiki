@@ -2,7 +2,7 @@
   * Upgrade to MySQL
   * Upgrade sciapps.org to master branch
     * Done: Remove gzip from maker since we are not archiving any more
-    * Done: Remove MaizeCode and SorghumDB from production (Just the type line?)
+    * Done: Remove MaizeCode and SorghumDB from production (Just the type line)
     * Done: Remove Beta apps from agaveAppList.json
     * Done: Change lib/iPC/SciApps.pm line 206: $result=browse_ils($path, $datastore_system, $datastore_homepath);
     * Done: Re-run public workflows, save jsons and update them
