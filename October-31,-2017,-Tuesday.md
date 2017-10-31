@@ -1,7 +1,11 @@
 * Bugs
   * Metadata didn't show up for the Annotation workflow
+    * Resolved by fixing system from data.sciapps.org to sciapps.org
+    * Also rebuild view to display more metadata
   * PCA app can't display three defined outputs although app has been updated
+    * Need to clean out browser cache and hard reload
   * Community version failed to load app form occasionally and need to refresh multiple times
+    * Could we set up preload apps as the public version?
 * Improvements
   * Load workflow
     * Make it a page? 
