@@ -13,5 +13,8 @@
   * My workflow
     * Done: Use favicon for actions?
     * Add total workflows count and max 20 per page?
+  * Diagram
+    * popup works with mermaid?
   * Frontpage
     * Increase image size with screen size? Or fix width?
+ 
