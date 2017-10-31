@@ -15,6 +15,7 @@
     * Add total workflows count and max 20 per page?
   * Diagram
     * popup works with mermaid?
+    * tooltip is supported: https://mermaidjs.github.io/flowchart.html
   * Frontpage
     * Increase image size with screen size? Or fix width?
  
