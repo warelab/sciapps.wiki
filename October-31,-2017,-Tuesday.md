@@ -11,6 +11,7 @@
     * Make it a page? 
     * Give the option of taking a url like inputs?
   * My workflow
-    * Use favicon for actions?
+    * Done: Use favicon for actions?
+    * Add total workflows count and max 20 per page?
   * Frontpage
     * Increase image size with screen size? Or fix width?
