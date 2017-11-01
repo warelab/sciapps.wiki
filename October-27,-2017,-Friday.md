@@ -27,6 +27,12 @@
         * Folder, out=$(ls $output_id), out is a long string separated by space, first one is folder name, this can be combined with 'one file' situation
         * Many folders, too complicate
         * Folders and files, too complicate 
+      * Compatibility
+        * To ensure compatibility, we can add _SciApps after output_id, which becomes output_id_SciApps
+        * In wrapper script, we check every input to see whether it ends with _SciApps
+          * If yes, we will decode it for the file or folder name
+          * If not, we will not decode it
+        * This will allow us to still use the fixed default filename approach for apps that can take fixed filename 
     * We don't even need to change workflow code if we set default_name=output_id
       * Do we really need to do this since we are mapping backwards now?
     * We still rely on user to resolve collapsing filenames
