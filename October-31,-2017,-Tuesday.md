@@ -13,6 +13,8 @@
   * My workflow
     * Done: Use favicon for actions?
     * Add total workflows count and max 20 per page?
+  * Public workflow
+    * Convert to page like 'My workflow' but without 'Edit' or 'Delete'
   * Diagram
     * popup works with mermaid?
     * tooltip is supported: https://mermaidjs.github.io/flowchart.html
