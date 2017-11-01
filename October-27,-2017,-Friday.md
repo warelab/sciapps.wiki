@@ -33,6 +33,7 @@
           * If yes, we will decode it for the file or folder name
           * If not, we will not decode it
         * This will allow us to still use the fixed default filename approach for apps that can take fixed filename 
+        * However, apps that are not designed to take the output_id folder will fail
     * We don't even need to change workflow code if we set default_name=output_id
       * Do we really need to do this since we are mapping backwards now?
     * We still rely on user to resolve collapsing filenames
