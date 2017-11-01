@@ -20,6 +20,10 @@
     * popup works with mermaid?
     * tooltip is supported: https://mermaidjs.github.io/flowchart.html
     * Download:  https://mermaidjs.github.io/mermaid-live-editor/
+  * Job page, necessary? How to distinguish them? With Agave job id?
+    * Can we add 'My jobs' page?
+    * List all jobs, allow delete and load
+    * 'Load' will make the job appear in the right column for building new workflows 
   * Frontpage
     * Increase image size with screen size? Or fix width?
  
