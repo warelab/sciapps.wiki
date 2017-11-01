@@ -15,6 +15,7 @@
     * Add total workflows count and max 20 per page?
   * Public workflow
     * Convert to page like 'My workflow' but without 'Edit' or 'Delete'
+    * Move text to 'Help', also add platform guide to help, contrary to current 'Quick Start'
   * Diagram
     * popup works with mermaid?
     * tooltip is supported: https://mermaidjs.github.io/flowchart.html
