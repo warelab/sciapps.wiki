@@ -16,6 +16,7 @@
   * Diagram
     * popup works with mermaid?
     * tooltip is supported: https://mermaidjs.github.io/flowchart.html
+    * Download:  https://mermaidjs.github.io/mermaid-live-editor/
   * Frontpage
     * Increase image size with screen size? Or fix width?
  
