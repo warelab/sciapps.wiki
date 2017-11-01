@@ -23,7 +23,7 @@
         * We can add additional boolean parameter 'workflow' or just ignore this?
       * Different output conditions
         * One file, out=$(ls $output_id)
-        * Many files, e.g. index, out=$(ls $output_id/*.fa)
+        * Many files, e.g. index, out=$(ls $output_id/*.fa) or gzip the files then gunzip, then out=$(ls $output_id/*.fa)
         * Folder, out=$(ls $output_id), out is a long string separated by space, first one is folder name, this can be combined with 'one file' situation
         * Many folders, too complicate
         * Folders and files, too complicate 
