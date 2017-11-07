@@ -11,6 +11,7 @@
       * A related question, can we support Stampede2 app on the public site? This will require archiving the results to data store or SciApps
   * Updating the methylation workflow
   * Divide list into pages with 50 maximum (or 20?)
+  * Metadata as tooltips on the workflow diagram (mostly CSS)
 * Planning
   * Add 'My jobs' page for user to load the job into History panel for building workflows
     * Divide list into pages
