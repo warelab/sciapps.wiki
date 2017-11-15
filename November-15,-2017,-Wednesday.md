@@ -24,6 +24,7 @@
       * Need to add more genomes to the Shiny app
 * MaizeCode
   * de-link SciApps and Apps with maizecode repo and synbolic link
+    * Create a new branch for public on maizecode repo
   * Create a new Agave system for depositing new Agave apps with files-upload
     * So we don't need to manually update de.sciapps.org
     * Doesn't work since brebiou is behind firewall
