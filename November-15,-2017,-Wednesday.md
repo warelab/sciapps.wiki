@@ -15,8 +15,11 @@
     * Need to make apps public!!!
     * Can add multiQC (need to improve the interface, check galaxy)
     * Can load JBrowse view? (need to check Araport tutorial from Matt)
+      * Need to test
     * Shall we point de.sciapps.org to brie for the community version?
+      * Yes, switch de.sciapps.org and dev1.sciapps.org, can hold until new year
     * In addition to private and public apps, we need to add curated apps that are public
+      * Curated apps can be private?
   * Use public version for backing up
   * Shall we change the topic of the webinar?
     * Assembly and annotation of small genomes
