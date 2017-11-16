@@ -16,6 +16,7 @@
     * Can add multiQC (need to improve the interface, check galaxy)
     * Can load JBrowse view? (need to check Araport tutorial from Matt)
     * Shall we point de.sciapps.org to brie for the community version?
+    * In addition to private and public apps, we need to add curated apps that are public
   * Use public version for backing up
   * Shall we change the topic of the webinar?
     * Assembly and annotation of small genomes
