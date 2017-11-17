@@ -37,7 +37,8 @@
     * Divide three columns and fix width for workflow name (250) and time (155)
   * Support 'Deleting' for 'My jobs'
   * Use the react-bootstrap-table for 'Public workflows'
-    * Move the content to 'Help'?
+    * Still manually update the table: http://allenfang.github.io/react-bootstrap-table/start.html
+    * Move the content to 'Help' (Done)
   * Update 'Help' page (Done)
     * Maximum upload is not 1.9 GB
     * Add link to platform guide to the beginning
