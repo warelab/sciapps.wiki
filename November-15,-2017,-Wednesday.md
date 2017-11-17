@@ -34,11 +34,11 @@
     * Doesn't work since brebiou is behind firewall
 * Possible improvements
   * Add 'Creating time' for 'My workflows'
-    * Divide three columns by 2,1,3?
+    * Divide three columns and fix width for workflow name (250) and time (155)
   * Support 'Deleting' for 'My jobs'
   * Use the react-bootstrap-table for 'Public workflows'
     * Move the content to 'Help'?
-  * Update 'Help' page
+  * Update 'Help' page (Done)
     * Maximum upload is not 1.9 GB
     * Add link to platform guide to the beginning
   * Add limit to data (1.9 GB) when user try to bring data from CyVerse Data Store
