@@ -32,3 +32,14 @@
   * Create a new Agave system for depositing new Agave apps with files-upload
     * So we don't need to manually update de.sciapps.org
     * Doesn't work since brebiou is behind firewall
+* Possible improvements
+  * Add 'Creating time' for 'My workflows'
+    * Divide three columns by 2,1,3?
+  * Support 'Deleting' for 'My jobs'
+  * Use the react-bootstrap-table for 'Public workflows'
+  * Update 'Help' page
+    * Maximum upload is not 1.9 GB
+    * Add link to platform guide to the beginning
+  * Add limit to data (1.9 GB) when user try to bring data from CyVerse Data Store
+    * Popup window with link to de.sciapps.org (the community version)
+    * 1.9 GB for a single file or folder?
