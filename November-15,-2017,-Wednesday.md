@@ -37,6 +37,7 @@
     * Divide three columns by 2,1,3?
   * Support 'Deleting' for 'My jobs'
   * Use the react-bootstrap-table for 'Public workflows'
+    * Move the content to 'Help'?
   * Update 'Help' page
     * Maximum upload is not 1.9 GB
     * Add link to platform guide to the beginning
