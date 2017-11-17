@@ -35,6 +35,7 @@
 * Possible improvements
   * Add 'Creating time' for 'My workflows'
     * Divide three columns and fix width for workflow name (250) and time (155)
+    * Also it seems that we can change workflow and description but changes are not saved
   * Support 'Deleting' for 'My jobs'
   * (Done) Use the react-bootstrap-table for 'Public workflows'
     * Still manually update the table: http://allenfang.github.io/react-bootstrap-table/start.html
