@@ -43,3 +43,4 @@
   * Add limit to data (1.9 GB) when user try to bring data from CyVerse Data Store
     * Popup window with link to de.sciapps.org (the community version)
     * 1.9 GB for a single file or folder?
+    * Can we add this limit on the Data Store side?
