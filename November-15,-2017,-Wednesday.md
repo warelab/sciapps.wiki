@@ -12,7 +12,10 @@
     * Change logout warning to "History panel will be erased but you can reload them from 'My jobs' page"
 * Webinar for methylation
   * Use community version
-    * Need to make apps public!!!
+    * Still keep apps private?
+      * We can still use one user
+      * We write to the sci_data folder
+      * Might be easy for us to set up cronjob so we can still keep data on the server?
     * Can add multiQC (need to improve the interface, check galaxy)
     * Can load JBrowse view? (need to check Araport tutorial from Matt)
       * Need to test
