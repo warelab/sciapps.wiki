@@ -10,7 +10,8 @@
     * **Or we ask user to do it manually in the assets folder? (easier to do)**
   * For jobs, this version works like the production version?
     * Shall we make atmosphere an execution system with storage?
-      * This will make it work exactly like the production version but it will be hard to configure
+      * This will make it work exactly like the production version but it will be hard to configure?
+         * This is probably a better idea on data handling but needs to register all apps to the system!
       * Otherwise: we use users' credentials and archive results back to Data Store
     * We probably no longer need https since its now a local SciApps
     * We use postgresql
