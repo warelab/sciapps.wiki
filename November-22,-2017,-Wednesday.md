@@ -1,7 +1,8 @@
 * Better idea on building the community version - We host it on Atmosphere/Jetstream only
   * We ask user to sign in twice?
-    * Need to login to config irods 
+    * Need to login to config irods
     * **Or we can ask user to configure it manually (easier to do)**
+    * **We can use fuse mount data store to apache folder so don't need to access through Agave!**
     * Need to figure out how to create the .agave file with a second time login
   * When we create the .agave file
     * We generate the assets folder automatically with all private and public app jsons and list json?
