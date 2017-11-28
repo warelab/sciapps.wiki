@@ -12,3 +12,9 @@
   * Done: Fix bugs on saving workflow names and descriptions
   * Add 'Search' to both 'My workflows' and 'My jobs'
   * Add 'Delete' to 'My jobs'
+* Plant Genomes and Biotechnology ToDos
+  * Configure SLURM to allow more jobs to be run
+    * Check whether sciapps.org is linked to lwang or liyawang
+    * Check sacct usage
+  * Will MAKER fill temp folder?
+    * Verify with Peter
