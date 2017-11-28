@@ -14,7 +14,7 @@
   * Add 'Delete' to 'My jobs'
 * Plant Genomes and Biotechnology ToDos
   * Configure SLURM to allow more jobs to be run
-    * Check whether sciapps.org is linked to lwang or liyawang
-    * Check sacct usage
+    * Check whether sciapps.org is linked to **lwang** or liyawang
+    * Changed from 46 to 64: sudo sacctmgr modify QOS set MaxCPUsPerUser=64
   * Will MAKER fill temp folder?
     * Verify with Peter
