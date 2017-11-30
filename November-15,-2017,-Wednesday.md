@@ -36,15 +36,15 @@
     * So we don't need to manually update de.sciapps.org
     * Doesn't work since brebiou is behind firewall
 * Possible improvements
-  * Deal with webhook problem
+  * (Done) Deal with webhook problem
     * When user check job status from right panel, job status gets updated
     * This provides one way for us to rescue?
   * Add 'Creating time' for 'My workflows'
     * Divide three columns and fix width for workflow name (250) and time (155)
-    * Also it seems that we can change workflow and description but changes are not saved
-  * Support 'Deleting' for 'My jobs'
-  * Support 'Search' for 'My jobs'
-  * Support 'Search' for 'My workflows'
+    * (Fixed) Also it seems that we can change workflow and description but changes are not saved
+  * (Done) Support 'Deleting' for 'My jobs'
+  * (Done) Support 'Search' for 'My jobs'
+  * (Done) Support 'Search' for 'My workflows'
   * (Done) Use the react-bootstrap-table for 'Public workflows'
     * Still manually update the table: http://allenfang.github.io/react-bootstrap-table/start.html
     * Move the content to 'Help'
