@@ -8,4 +8,4 @@
     * We will develop workflow (on the community version) only when necessary?
 * Possible improvements
   * Modify login interface
-  * Add Categories?
+  * Add Categories for curated apps?
