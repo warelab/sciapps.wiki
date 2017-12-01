@@ -9,3 +9,7 @@
 * Possible improvements
   * Modify login interface
   * Add Categories for curated apps?
+    * Still keep private and public apps on top
+  * Enable sharing on the 'My workflows' page?
+    * Ask user to enter another user's CyVerse username or implement something like DE?
+    * Can we share data, and system (if private) through Agave?
