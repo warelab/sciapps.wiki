@@ -4,5 +4,8 @@
     * The folder name is set so that user can find them easily from the public version
   * The community version will handle heavy lifting (e.g. FastQC, SNP calling, Bismark, Alignment, etc)
   * The public version will handle light lifting and visualization (e.g. MultiQC, GWAS, Manhattan plot, Genome Browser? Methylkit, etc)
- * Such design will allow us to use tools in DE to construct workflows and tutorials
-    * We will make workflow (on the community version) only when necessary?
+* Such design will allow us to use tools in DE to construct workflows and tutorials
+    * We will develop workflow (on the community version) only when necessary?
+* Possible improvements
+  * Modify login interface
+  * Add Categories?
