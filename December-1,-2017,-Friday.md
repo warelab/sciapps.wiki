@@ -1,0 +1,8 @@
+* Connection between community version and public version
+  * The community version will archive results into /iplant/home/user/sci_data/results/toolName-submitTime-randomChars
+    * We need to create the folder and Agave will dump results there if archive is true and archive path is provided
+    * The folder name is set so that user can find them easily from the public version
+  * The community version will handle heavy lifting (e.g. FastQC, SNP calling, Bismark, Alignment, etc)
+  * The public version will handle light lifting and visualization (e.g. MultiQC, GWAS, Manhattan plot, Genome Browser? Methylkit, etc)
+ * Such design will allow us to use tools in DE to construct workflows and tutorials
+    * We will make workflow (on the community version) only when necessary?
