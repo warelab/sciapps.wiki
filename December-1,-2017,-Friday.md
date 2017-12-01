@@ -13,3 +13,5 @@
   * Enable sharing on the 'My workflows' page?
     * Ask user to enter another user's CyVerse username or implement something like DE?
     * Can we share data, and system (if private) through Agave?
+      * Data is possible but confusing, thinking about 'Shared with me' function in DE that we don't support
+      * System sharing is tricky: Does user want to share? Also we need to read into the app json for it?
