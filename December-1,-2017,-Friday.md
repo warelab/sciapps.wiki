@@ -15,3 +15,7 @@
     * Can we share data, and system (if private) through Agave?
       * Data is possible but confusing, thinking about 'Shared with me' function in DE that we don't support
       * System sharing is tricky: Does user want to share? Also we need to read into the app json for it?
+* Metadata
+  * For inputs, can we use Dennis's instruction to pull metadata from DE (on diagram)?
+    * We can add metadata in DE or bulk upload
+    * We don't need to manually handle the metadata!
