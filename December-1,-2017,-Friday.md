@@ -19,3 +19,12 @@
   * We can add metadata in DE or bulk upload
   * We don't need to manually handle the metadata!
   * We need to change input link and output link to Data Common links (currently has bug) 
+* MaizeCode demo
+  * Add a demo dataset to maizecode folder
+  * Authenticate like Dennis suggested and write a script to add metadata to the file
+  * Construct a workflow (star index, align)
+  * Demo the workflow and diagram
+    * Analyzing all on the Cold Spring Harbor server (Probably not)
+    * Publishing workflow to CyVerse (Re-analysis?)
+    * Adding metadata
+    * Display diagram and metadata
