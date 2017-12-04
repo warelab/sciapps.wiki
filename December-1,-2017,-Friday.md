@@ -21,7 +21,7 @@
   * We need to change input link and output link to Data Common links (currently has bug) 
 * MaizeCode demo
   * Add a demo dataset to maizecode folder
-  * Authenticate like Dennis suggested and write a script to add metadata to the file
+  * Add bulk metadata to the file: https://www.youtube.com/watch?time_continue=4&v=lrKDVEulci4
   * Construct a workflow (star index, align)
   * Demo the workflow and diagram
     * Analyzing all on the Cold Spring Harbor server (Probably not)
