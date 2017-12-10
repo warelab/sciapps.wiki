@@ -6,7 +6,7 @@
   * Add 'Clear' for History so we don't need to refresh the page
   * Add a direct link to each workflow so we can build a data.maizecode.org page
 * Critical
-  * Construct output link from app json instead of job json
+  * Construct output link from job json? or automate on the database level
     * So we can construct data store link without re-run each analysis
     * We still need to run at least one dataset to make sure everything ok
   * We need to find an easy way to deliver public workflows
