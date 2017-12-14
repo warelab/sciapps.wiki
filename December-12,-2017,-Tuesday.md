@@ -14,7 +14,7 @@
   * Construct output link from job json? or automate on the database level
     * So we can construct data store link without re-run each analysis
     * We still need to run at least one dataset to make sure everything ok
-  * We need to find an easy way to deliver public workflows
-    * Instead of manually, we should be able to automate it
-    * Shall we use one database after automation?
-    * Shall we just construct different paths for inputs and outputs with one database?
+  * To deliver public workflows, we should be able to automate it with a script that does two things
+    * Convert a workflow json by replacing app-ids (private-to-public) and input paths (cshl-to-datastore)
+    * Add the workflow to the dev1 database with the converted workflow json
+    * dev1 needs to be modified to construct the datastore link for such unarchived situations
