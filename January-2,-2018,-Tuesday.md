@@ -7,7 +7,7 @@
   * Saving unfinished workflows
   * Move workflow name and description to the "Save" button on the diagram
   * Preview output folder (?)
-  * Save calculated workflow depth at building page (?)
+  * Save calculated workflow depth at building step (?)
 * Working on webinar slides after PAG
 * After webinar
   * Implement DE workflow building method
