@@ -1,7 +1,7 @@
 * Possible bugs and improvements in community version
   * Clean up apps list on dev1, e.g. beta apps shouldn't show up
   * Private app forms not showing up sometime and need refreshing
-  * User is Logged out but still showing logging in with no private apps showing up
+  * User is Logged out after a while but still showing logging in with no private apps showing up
   * Can we simply use de.sciapps.org to point to the same folder?
     * Do we need to modify any paths/URLs? 
 * Finished
