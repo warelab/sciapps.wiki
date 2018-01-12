@@ -5,6 +5,7 @@
     * Can/shall we refresh the token automatically?
   * Can we simply use de.sciapps.org to point to the same folder?
     * Do we need to modify any paths/URLs? 
+    * de and dev1 are both pointed to /home/zlu/project/AgaveWeb/MaizeCode/agavedancer/public (/usr/local/apache2/conf/httpd.conf) but showing different contents
 * Finished
   * Move workflow name and description to the "Save" button on the diagram
   * Added matched job number from history panel to workflow diagram
