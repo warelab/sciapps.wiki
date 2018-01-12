@@ -1,3 +1,9 @@
+* Possible bugs and improvements in community version
+  * Clean up apps list on dev1, e.g. beta apps shouldn't show up
+  * Private app forms not showing up sometime and need refreshing
+  * User is Logged out but still showing logging in with no private apps showing up
+  * Can we simply use de.sciapps.org to point to the same folder?
+    * Do we need to modify any paths/URLs? 
 * Finished
   * Move workflow name and description to the "Save" button on the diagram
   * Added matched job number from history panel to workflow diagram
@@ -6,9 +12,3 @@
   * Default workflow diagram to LR and added option for redrawing TD
   * Running workflow can now be saved for pulling up the diagram again
     * Makes it possible to run multiple workflows at the same time
-* Possible bugs and possible improvements in community version
-  * Clean up apps list on dev1, e.g. beta apps shouldn't show up
-  * Private app forms not showing up sometime and need refreshing
-  * User is Logged out but still showing logging in with no private apps showing up
-  * Can we simply use de.sciapps.org to point to the same folder?
-    * Do we need to modify any paths/URLs? 
