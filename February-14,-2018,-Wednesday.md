@@ -14,10 +14,10 @@
     * We could use axios to talk to Agave directly (bypass Perl SDK) but still need to have dancer running for observing Agave notifications
     * Otherwise we can replace Perl with PHP residing in apache directly without something like dancer, the perl web framework
     * Dancer's issue is that we can not host multiple domains on one server
- * React updates discussion
+  * React updates discussion
     * Router that will trigger many interactive updates
     * Authentication that will also trigger many interactive updates
     * Redux, reducer, Reflex
- * Papers
+  * Papers
     * PEARC due sometime march
     * Lessons learned draft due this week
