@@ -1,0 +1,9 @@
+* Issues
+  * Final fix in delay of saving running workflow by saving immediately
+* Improvement
+  * maxCardinity
+* API
+  * Swagger + MySQL
+  * Focus on the workflow level with curls for list, status, submit, cancel, delete
+  * Command line SDK?
+  * Use metadata to check pair-end reads for job submission?   
