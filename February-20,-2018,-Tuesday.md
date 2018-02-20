@@ -5,7 +5,7 @@
   * Building arbitrary workflows
   * Load app form over diagram?
 * Atmo
-  * Remove iRODS component
+  * Remove iRODS component (also on de.sciapps.org, we can create the sci_data folder in the backend)
 * API
   * Swagger + MySQL
   * Focus on the workflow level with curls for list, status, submit, cancel, delete
