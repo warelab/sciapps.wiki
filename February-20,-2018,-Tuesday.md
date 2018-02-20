@@ -1,8 +1,9 @@
 * Issues
   * Final fix in delay of saving running workflow by saving immediately
-* Improvement
+* Improvements
   * maxCardinity
-  * Build arbitrary workflows
+  * Building arbitrary workflows
+  * Load app form over diagram?
 * API
   * Swagger + MySQL
   * Focus on the workflow level with curls for list, status, submit, cancel, delete
