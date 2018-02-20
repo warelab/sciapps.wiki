@@ -4,6 +4,8 @@
   * maxCardinity
   * Building arbitrary workflows
   * Load app form over diagram?
+* Atmo
+  * Remove iRODS component
 * API
   * Swagger + MySQL
   * Focus on the workflow level with curls for list, status, submit, cancel, delete
