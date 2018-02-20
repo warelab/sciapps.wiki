@@ -1,4 +1,5 @@
 Meeting minutes:
+* [February 20, 2018, Tuesday](https://github.com/warelab/sciapps/wiki/February-20,-2018,-Tuesday)
 * [February 14, 2018, Wednesday](https://github.com/warelab/sciapps/wiki/February-14,-2018,-Wednesday)
 * [February 6, 2018, Tuesday](https://github.com/warelab/sciapps/wiki/February-6,-2018,-Tuesday)
 * [January 30, 2018, SICNA meeting](http://www.cvent.com/events/sorghum-improvement-conference-of-north-america-2018/event-summary-00d85fb19a744c1b88acfb443c804566.aspx?dvce=1)
