@@ -2,6 +2,7 @@
   * Final fix in delay of saving running workflow by saving immediately
 * Improvement
   * maxCardinity
+  * Build arbitrary workflows
 * API
   * Swagger + MySQL
   * Focus on the workflow level with curls for list, status, submit, cancel, delete
