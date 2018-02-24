@@ -4,7 +4,7 @@
   * maxCardinity
   * Building arbitrary workflows
   * Load app form over diagram?
-  * Avoid staging too much data at one time, especially with replicates?
+  * Avoid staging too much data at one time, especially with replicates? Maybe we should only submit 2nd (or 3rd) job when 1st (or both 1st and 2nd) job is running so that we are not staging more than 1 (or 2) jobs at the same time
   * Allow 'job name'?
   * Run as maizecode user? since we can't afford concurrent staging?
 * Atmo
