@@ -1,3 +1,23 @@
+* Ideas
+  * For de.sciapps.org, switch back to Agave for file browsing
+    * User can see all of their data (results are still saved in sci_data)
+    * Create the sci_data folder for users if not existing 
+      * Tony already handled it? Will it be a delay in permission setting?
+    * This will allow us to create the Atmosphere image
+      * Remove requirements on https?
+      * Add app management? Like add category, add app with category, etc so that app json can be automatically created
+  * For sciapps.org, switch back to TACC and DS
+    * Still use maizecode user to browse sci_data and submit jobs to TACC
+    * Allow us to release workflow prototypes and continuously modify them
+    * Need to figure out visualization for GWAS, annotation since results are now live at DS
+      * For Manhattan plot, maybe upload the data
+      * For browser, use DE links
+  * For de2.sciapps.org, the only version that supports local jobs
+    * Upgrade to MySQL or connect to Halcott?
+    * Pending on completion of de.sciapps.org and sciapps.org
+  * Tutorials
+    * Modify the tutorial part for visualization
+    * Add tutorial for the community version
 * Issues
   * Final fix in delay of saving running workflow by saving immediately
 * Improvements
