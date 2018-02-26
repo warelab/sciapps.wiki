@@ -20,6 +20,7 @@
     * Add tutorial for the community version
 * Issues
   * Final fix in delay of saving running workflow by saving immediately
+  * For a completed workflow, why do we need to keep refreshing for status? This causes a problem when checking for a file by scrolling down the diagram. The refreshing always move the focus to the top part of the diagram if the diagram is very tall 
 * Improvements
   * maxCardinity
   * Building arbitrary workflows
