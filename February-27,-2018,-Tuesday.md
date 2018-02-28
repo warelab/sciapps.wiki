@@ -8,5 +8,15 @@
       * input_id2, input_id3, ... need to be removed from app JSON
     * Make "+" disappear when maxCardinity is reached
     * Add "-" for removing
+  * Need to rethink with mapping output id to filenames
+    * It seems folder will create confusion for replicates and have to specify additional parameter if order is critical (e.g. rsem_de)
+    * Leaning towards adding output id as prefix, e.g. ss_a.txt, sc_ss_a.txt
+    * Filename will get very long but captures what has happened and we only need to decode the first prefix
+      * Can make output id short or more meaningful?
+      * ?
+    * Tricky since output id is not passed to the wrapper script
+    * Tricky for workflow diagram and history column
+      * We need to display the full name of the output file or output id?
+      * Workflow engine needs to search for full name given an output id
 * Limit concurrent jobs with a global variable that counts submitted jobs not passing staged step 
 * Remaining topics for Friday
