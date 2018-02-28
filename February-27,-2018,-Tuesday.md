@@ -19,4 +19,6 @@
       * We need to display the full name of the output file or output id?
       * Workflow engine needs to search for full name given an output id
 * Limit concurrent jobs with a global variable that counts submitted jobs not passing staged step 
+* issues on de.sciapps.org
+  * Updates are not reflected since we have captured a static json. Shall we add refresh button?
 * Remaining topics for Friday
