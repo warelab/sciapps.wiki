@@ -21,4 +21,5 @@
 * Limit concurrent jobs with a global variable that counts submitted jobs not passing staged step 
 * issues on de.sciapps.org
   * Updates are not reflected since we have captured a static json. Shall we add refresh button?
+  * Pending to Staging is not reflected on table, so it seems that we are not notified?
 * Remaining topics for Friday
