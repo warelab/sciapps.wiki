@@ -10,7 +10,7 @@
     * Add "-" for removing
   * Need to rethink with mapping output id to filenames
     * It seems folder will create confusion for replicates and have to specify additional parameter if order is critical (e.g. rsem_de)
-    * Leaning towards adding output id as prefix, e.g. ss_a.txt, sc_ss_a.txt
+    * Leaning towards adding output id as prefix, e.g. ss_a.txt, sc_ss_a.txt, also check [old notes](https://github.com/warelab/sciapps/wiki/October-24,-2017,-Tuesday)
     * Filename will get very long but captures what has happened and we only need to decode the first prefix
       * Can make output id short or more meaningful?
       * ?
