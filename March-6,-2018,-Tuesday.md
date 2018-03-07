@@ -10,5 +10,6 @@
   * How to update private apps that are already staged? Submit a ticket for now
   * Provide a share button for workflow URL?
   * Visualize or load a workflow is very slow sometimes! Display output id then replace them or add the output file name to workflow JSON?
-  * Re-running workflow is automatically saved but output is not loaded 
+  * Re-running workflow is automatically saved but output is not loaded, and use it for building workflow is not right
+  * All outputs are listed in the History panel 
 * Will need to add a global variable to control total jobs in staging 
