@@ -8,4 +8,5 @@
   * On the diagram, mouse over showing output id not full name even after a job is completed, might want to show description?
   * After saving the newly built or running workflow, the button is still showing 'Save Workflow' not 'Saved'
   * How to update private apps that are already staged? Submit a ticket for now
+  * Provide a share button for workflow url?
 * Will need to add a global variable to control total jobs in staging 
