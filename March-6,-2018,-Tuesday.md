@@ -4,5 +4,8 @@
     * History has no display of output filename before a job is completed
 * Workflow JSON contains just output ids, not output filenames
   * Loading a workflow will need to find real output filenames
-* Prefix modifications are almost done, need to verify
-* Will need to add global variable to control total jobs in staging 
+* Prefix modifications are almost done, need to check bugs
+  * On the diagram, mouse over showing output id not full name even after a job is completed, might want to show description?
+  * After saving the newly built or running workflow, the button is still showing 'Save Workflow' not 'Saved'
+  * How to update private apps that are already staged? Submit a ticket for now
+* Will need to add a global variable to control total jobs in staging 
