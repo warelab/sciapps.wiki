@@ -9,5 +9,5 @@
   * After saving the newly built or running workflow, the button is still showing 'Save Workflow' not 'Saved'
   * How to update private apps that are already staged? Submit a ticket for now
   * Provide a share button for workflow URL?
-  * Visualize or load a workflow is very slow! Display output id then replace them or add the output file name to workflow JSON?
+  * Visualize or load a workflow is very slow sometimes! Display output id then replace them or add the output file name to workflow JSON?
 * Will need to add a global variable to control total jobs in staging 
