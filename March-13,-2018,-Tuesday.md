@@ -1,0 +1,16 @@
+* Cancelled
+* Possible improvements to the ENCODE RNA-Seq workflow
+  * Add checking for unzipped reads to STAR_align_Stampede2
+  * Add code to generate index files for STAR_align_Stampede2
+    * For alignments to both genome and transcript?
+  * Add output-genome-bam option to RSEM_quant for alignments in either genomic or transcript coordinates
+  * STAR index may fail if 100 GB storage is not guaranteed
+    * Consider moving to Wrangler? How about their queue
+* Tutorial
+  * Visualization for strand-specific reads or not: https://galaxyproject.org/tutorials/rb_rnaseq/stranded_result.png
+  * Visualization for all reads being derived from forward or reverse strand (needed by RSEM_quant)
+* Basic flow for visualization
+    * Click on file to go to Data Common landing page
+    * Open in Discovery Environment
+    * Generate Genome Browser link
+    * Visualize in Genome Browser (JBrowse? Dalliance? UCSC? Apollo? Hosted on data.maizecode.org?)
