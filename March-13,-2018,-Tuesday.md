@@ -6,6 +6,9 @@
   * Add output-genome-bam option to RSEM_quant for alignments in either genomic or transcript coordinates
   * STAR index may fail if 100 GB storage is not guaranteed
     * Consider moving to Wrangler? How about their queue
+* Possible improvements to the GWAS workflow
+  * Move apps to TACC?
+  * Compress marker results
 * Tutorial
   * Visualization for strand-specific reads or not: https://galaxyproject.org/tutorials/rb_rnaseq/stranded_result.png
   * Visualization for all reads being derived from forward or reverse strand (needed by RSEM_quant)
