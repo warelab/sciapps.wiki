@@ -17,3 +17,4 @@
     * Open in Discovery Environment
     * Generate Genome Browser link
     * Visualize in Genome Browser (JBrowse? Dalliance? UCSC? Apollo? Hosted on data.maizecode.org?)
+    * https://github.com/Arabidopsis-Information-Portal/jbrowse-tabix-howto/wiki/Steps-to-process-BAM-files
