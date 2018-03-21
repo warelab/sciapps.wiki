@@ -6,3 +6,6 @@
 * Will update the production site with the no archiving version
 * New issues on the current production site
   * It seems that jobs with inputs from the CyVerse Data Store failed to get submitted to Agave
+* Updates needed for the workflows
+  * Annotation
+    * For inputs, turn parameter passing off and compress all input files?
