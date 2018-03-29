@@ -48,3 +48,4 @@
       * Just use workflow json and load jobs for status and output folder
       * link output files to the folder instead of individual files (so no longer need to search for files)
       * Only display output ids (no longer try to match with individual files)
+    * Adding a tutorial column/link for public workflows
