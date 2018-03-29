@@ -28,7 +28,7 @@
           * user	0m0.042s
           * sys 	0m57.115s
         * [liyawang@brie7 agave]$ time cp *.gz *.fastq ../tacc/jobs_cshl/maizecode/test/.
-          * real	7m9.410s
+          * real	7m9.410s (5m57s)
           * user	0m0.042s
           * sys 	1m1.983s
         * [liyawang@brie7 agave]$ time cp ../tacc/jobs_cshl/maizecode/test/*  ../tacc/jobs_cshl/maizecode/test1/.
@@ -39,6 +39,10 @@
           * real	2m58.937s
           * user	0m0.163s
           * sys	        0m42.421s
+        * [liyawang@wildcat maizecode]$ time cp test/* test1/.
+          * real	0m30.816s
+          * user	0m0.125s
+          * sys 	0m30.696s
       * Might be useful links
         * https://serverfault.com/questions/547604/transfer-between-two-nfs-shares-on-the-same-machine
         * also Googing 'optimizing NFS mount'? 
