@@ -35,6 +35,10 @@
           * real	9m27.909s
           * user	0m0.047s
           * sys 	1m4.079s
+        * [liyawang@brie7 agave]$ time cp *.gz *.fastq test1/.
+          * real	2m58.937s
+          * user	0m0.163s
+          * sys	        0m42.421s
       * Might be useful links
         * https://serverfault.com/questions/547604/transfer-between-two-nfs-shares-on-the-same-machine
         * also Googing 'optimizing NFS mount'? 
