@@ -16,3 +16,19 @@
     * Could add "flowchart": { "curve": 'basis'  } to the online editor: https://mermaidjs.github.io/mermaid-live-editor
   * Maximal number of concurrent data transfer: https://unix.stackexchange.com/questions/416498/set-a-limit-on-concurrent-ssh-sftp-connections-to-2-per-user
     * Need to discuss with Rion and Peter
+    * Agave is actually only doing server side copy when both host and user account are the same (not necessary to have compute and storage as the same system? Need to test)
+    * We observed a lot of NFS traffic on ascutney, brie7, and wildcat via bmon
+    * The bottleneck is the NFS mounting, more ideal situation will be purchasing ascutney with plenty of storage space so all copies happen locally (when Agave staging data from wildcat to wildcat on brie7) instead of relying on NFS transfer
+    * The pipeline idea makes ascutney also involved in transferring data
+    * Possible improvements given the current setup
+      * Keep input data on brie7? Will need to mount it to wildcat for h5ai? So data will be copied from brie7 to wildcat during staging, which could be 2x faster since its not reading & writing the same server
+      * Keep index files on fixed location on wildcat so no staging is needed
+      * Limit maximum number of jobs that can run concurrently, maybe 6? Ideally, we just want to limit that in half hour time interval or so. need to check SLURM
+  * Interface improvement discussed with Jerry
+    * Speeding up loading workflow
+      * Just use workflow json
+      * Don't load job and search for output until user clicks to expand a job (might need to add a circling thing?)
+    * Speeding up loading diagram
+      * Just use workflow json and load jobs for status and output folder
+      * link output files to the folder instead of individual files (so no longer need to search for files)
+      * Only display output ids (no longer try to match with individual files)
