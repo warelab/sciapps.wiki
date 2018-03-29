@@ -22,6 +22,22 @@
     * The pipeline idea makes ascutney also involved in transferring data
     * Possible improvements given the current setup
       * Keep input data on brie7? Will need to mount it to wildcat for h5ai? So data will be copied from brie7 to wildcat during staging, which could be 2x faster since its not reading & writing the same server
+        * Benchmark results (only see minor improvements for moving $24 GB data from brie7)
+        * [liyawang@brie7 agave]$ time cp ../tacc/jobs_cshl/maizecode/test/* .
+          * real	4m39.879s
+          * user	0m0.042s
+          * sys 	0m57.115s
+        * [liyawang@brie7 agave]$ time cp *.gz *.fastq ../tacc/jobs_cshl/maizecode/test/.
+          * real	7m9.410s
+          * user	0m0.042s
+          * sys 	1m1.983s
+        * [liyawang@brie7 agave]$ time cp ../tacc/jobs_cshl/maizecode/test/*  ../tacc/jobs_cshl/maizecode/test1/.
+          * real	9m27.909s
+          * user	0m0.047s
+          * sys 	1m4.079s
+      * Might be useful links
+        * https://serverfault.com/questions/547604/transfer-between-two-nfs-shares-on-the-same-machine
+        * also Googing 'optimizing NFS mount'? 
       * Keep index files on fixed location on wildcat so no staging is needed
       * Limit maximum number of jobs that can run concurrently, maybe 6? Ideally, we just want to limit that in half hour time interval or so. need to check SLURM
   * Interface improvement discussed with Jerry
