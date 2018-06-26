@@ -1,0 +1,30 @@
+* To do
+  * Push to maizecode branch, and deploy on de2.sciapps.org
+  * Adjust history job name length so it won't wrap to two lines
+  * Modify link and visualize buttons
+    * Can we let link button to copy link to history (not clickable but downloadable)
+    * Visualize button will open the file (disable it for genome browser files, bam, etc)
+* Plan for ENCODE DCC
+  * iRODS webfront end (might be tricky, we can rely on icommands, DE, CyberDuck)
+  * Workflow API
+    * Command line version of SciApps
+      * Give RNA-Seq as an example, we have the workflow json for one replicate, now we want to apply the workflow to another replicate (paired reads)
+      * curl -sk -H "Authorization: Bearer $ACCESS_TOKEN" -X POST -F "fileToUpload=@job.json" https://public.tenants.agaveapi.co/jobs/v2?pretty=true
+         * Workflow JSON
+         * New set of reads (replace inside JSON)
+         * Workflow name (replace inside JSON)
+  * Flow
+    * Search
+      * elasticsearch vs solr vs mysql (preferred)
+      * Assume we have run two sets of RNA-Seq data (data_a (root) and data_b (shoot))
+      * Search for 'root' should return following page
+        * Left: filter by organism (B73, W22, NC350, Til11) and Tissue
+        * Right: List of workflow names (some metadata, workflow_id, summary or workflow description)
+        * Example: 
+          * /iplant/home/shared/maizecode/B73v4/RNA-seq/B73LongRampage/BioProject_PRJNA438108
+          * https://www.encodeproject.org/search/?searchTerm=h3k4me3
+      * Click on each workflow will bring up the workflow page
+        * Example: https://www.encodeproject.org/experiments/ENCSR285FZP/
+        * Question: Do we use one workflow for one replicate or one workflow for all replicates?
+    * Download
+    * Visualize
