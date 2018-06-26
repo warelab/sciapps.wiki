@@ -14,6 +14,15 @@
          * New set of reads (replace inside JSON)
          * Workflow name (replace inside JSON)
   * Flow
+    * Domain we will use: data.maizecode.org (brie)
+      * We have a workflow JSON with inputs from CyVerse Data Store and outputs archived to there too
+      * We have metadata attached to inputs (reads)
+        * /iplant/home/shared/maizecode/B73v4/RNA-seq/B73LongRampage/BioProject_PRJNA438108/BioSample1/BioSample1Library1
+        * Most metadata @BioSample1, some @BioProject_PRJNA438108, and @BioSample1Library1 (distinguish RNA-Seq from RAMPAGE) 
+        * Can we generate a 'experiment JSON'?
+          * Workflow JSON id
+          * Replicate JSON id for each input data: combines metadata for each input file
+          * We need to use DS uuid for each file instead of path? Maybe we will use path for now
     * Search
       * elasticsearch vs solr vs mysql (preferred)
       * Assume we have run two sets of RNA-Seq data (data_a (root) and data_b (shoot))
@@ -26,5 +35,12 @@
       * Click on each workflow will bring up the workflow page
         * Example: https://www.encodeproject.org/experiments/ENCSR285FZP/
         * Question: Do we use one workflow for one replicate or one workflow for all replicates?
+          * We will use one workflow for all replicates
+          * However, each replicate has one BioSample ID @ NCBI SRA
+      * Page rendering
+          * Example: https://www.encodeproject.org/experiments/ENCSR285FZP/?format=json
     * Download
+      * For inputs, we can make them public and direct user to Data Common landing page
+      * For outputs, they are already public through the workflow, and direct user to DC landing page
     * Visualize
+      * Direct user to SciApps to visualize results
