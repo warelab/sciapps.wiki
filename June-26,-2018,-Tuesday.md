@@ -1,3 +1,14 @@
+* Bugs
+  * Jbrowse_out
+    * Maybe just keep it at CSHL? Otherwise will need to copy it and uncompress it
+    * If so, need to remove both annotation and assembly workflows from de.sciapps.org
+  * FastQC_out
+    * Folder can not be visualized
+    * For the visualization window, we might need to browse down to files for both 'link' and 'visualization'
+  * TACC samtools index does not always work, not sure why we get following error
+    * http://datacommons.cyverse.org/browse/iplant/home/lwang/sci_data/results/STAR_align_Stampede2-2.5.3_7329c7f7-c480-49c9-a7c1-d33cd05236ca/job-for-star_align_stampede2-2-5-3-6785646041787526680-242ac113-0001-007.err
+    * samtools: error while loading shared libraries: /usr/local/bin/../lib/./libssl.so.1.0.0: unsupported version 0 of Verneed record
+    * https://github.com/openssl/openssl/issues/4170
 * To do
   * Push to maizecode branch, and deploy on de2.sciapps.org
   * Adjust history job name length so it won't wrap to two lines
