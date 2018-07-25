@@ -5,7 +5,7 @@
   * After clicking on 'Copy to clipboard', highlight the link
   * Remove the current text 'Please copy this link'
   * Optionally: check for index file, probably not necessary since our workflows always create index file
-* PEARC discussion
+* PEARC discussion (657 attendee, 77 students)
   * OSG funding is going to be cut, long term storage with TACC
   * Agave, Stampede2 funding, TACC staffs
   * Agave deployer, UH and Melbourne
