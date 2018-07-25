@@ -6,6 +6,6 @@
   * Remove the current text 'Please copy this link'
   * Optionally: check for index file, probably not necessary since our workflows always create index file
 * PEARC discussion
-  * OSG funding is going to be cut (Mat Rynge, Pegasus)
-  * Agave, Stampede2 funding, TACC staffs (Weijia)
-  * Discussion with Fonner, Rion
+  * OSG funding is going to be cut, long term storage with TACC
+  * Agave, Stampede2 funding, TACC staffs
+  * Agave deployer, UH and Melbourne
