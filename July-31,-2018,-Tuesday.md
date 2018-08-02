@@ -8,6 +8,7 @@
   * We should only copy plot file, or file that needs shiny application
 * Other modifications
   * Remove 'Load workflow'
+  * Add 'Example' tab for data browsing to /iplant/home/maizecode/example
   * Update documentation
 * Hapmap
   * Integrate SNPs with other data on GBrowse
