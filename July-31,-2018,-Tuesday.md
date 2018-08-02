@@ -6,6 +6,9 @@
   * Are we starting to copy data once clicked on the 'eye' icon?
   * If so, we should stop it and only copy when user click on visualization after clicking on the 'eye' icon
   * We should only copy plot file, or file that needs shiny application
+* Other modifications
+  * Remove 'Load workflow'
+  * Update documentation
 * Hapmap
   * Integrate SNPs with other data on GBrowse
 * Tripal
