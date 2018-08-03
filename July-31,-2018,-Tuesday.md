@@ -7,8 +7,8 @@
   * If so, we should stop it and only copy when user click on visualization after clicking on the 'eye' icon
   * We should only copy plot file, or file that needs shiny application
 * Other modifications
-  * Remove 'Load workflow'
-  * Add 'Example' tab for data browsing to /iplant/home/maizecode/example
+  * Remove 'Load workflow' (done)
+  * Add 'Example' tab for data browsing to /iplant/home/maizecode/example and change permission (done for development evironment)
   * Update documentation
 * Hapmap
   * Integrate SNPs with other data on GBrowse
