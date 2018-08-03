@@ -10,6 +10,7 @@
   * Remove 'Load workflow' (done)
   * Add 'Example' tab for data browsing to /iplant/home/maizecode/example and change permission (done for development evironment)
   * Update documentation
+    * Step 2,4 pic need to be updated
 * Hapmap
   * Integrate SNPs with other data on GBrowse
 * Tripal
