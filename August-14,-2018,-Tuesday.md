@@ -7,6 +7,6 @@
     * Can't do it directly with the current implementation
       * Check staging in https://github.com/warelab/sciapps/blob/maizecode/agavedancer/public/javascripts/stores/jobsStore.js
     * Use a job? It will be slow comparing with directly copying
-    * Use php script to uncompress the file then redirect the URL?
+    * Use a php script to uncompress the file then redirect the URL?
       * https://stackoverflow.com/questions/11265914/how-can-i-extract-or-uncompress-gzip-file-using-php
     * Use a different site (like de.sciapps.org) to perform the visualization? Then we need to host a different site or build a different function?
