@@ -1,8 +1,8 @@
-* Updates on view button
+* Updates on the **View** button
   * Should check whether file is there if clicked
   * A circling image should be shown while checking
 * Handling annotation output
-  * We have to compress the folder
+  * We have to compress the folder or remove the visualization output
   * How do we uncompress?
     * Can't do it directly with the current implementation
       * Check staging in https://github.com/warelab/sciapps/blob/maizecode/agavedancer/public/javascripts/stores/jobsStore.js
