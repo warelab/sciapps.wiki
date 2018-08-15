@@ -7,6 +7,14 @@
     * Can't do it directly with the current implementation
       * Check staging in https://github.com/warelab/sciapps/blob/maizecode/agavedancer/public/javascripts/stores/jobsStore.js
     * Use a job? It will be slow comparing with directly copying
+       * Plan to implement this
+       * Make a same name folder on sciapps.org system
+       * Check the folder, if exist, go to visualization
+       * Need a way to prevent user submitting multiple jobs
+       * For GWAS, we will compress manhattan.plot as manhattan.plot.gz
+       * For MAKER, we will compress jbrowse_out as jbrowse_out.jbrowse as jbrowse_out.jbrowse.gz
+       * The app will take one input and uncompress it
+       * SciApps will handle generating the new URL and apache will redirect it
     * Use a php script to uncompress the file then redirect the URL?
       * https://stackoverflow.com/questions/11265914/how-can-i-extract-or-uncompress-gzip-file-using-php
     * Use a different site (like de.sciapps.org) to perform the visualization? Then we need to host a different site or build a different function?
