@@ -12,7 +12,7 @@
        * Check the folder, if exist, go to visualization
        * Need a way to prevent user submitting multiple jobs
        * For GWAS, we will compress manhattan.plot as manhattan.plot.gz
-       * For MAKER, we will compress jbrowse_out as jbrowse_out.jbrowse as jbrowse_out.jbrowse.gz
+       * For MAKER, we will compress jbrowse_out and jbrowse_out.jbrowse as jbrowse_out.jbrowse.gz
        * The app will take one input and uncompress it
        * SciApps will handle generating the new URL and apache will redirect it
     * Use a php script to uncompress the file then redirect the URL?
