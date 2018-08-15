@@ -11,9 +11,9 @@
        * Make a same name folder on sciapps.org system
        * Check the folder, if exist, go to visualization
        * Need a way to prevent user submitting multiple jobs
-       * For GWAS, we will compress manhattan.plot as manhattan.plot.gz
-       * For MAKER, we will compress jbrowse_out and jbrowse_out.jbrowse as jbrowse_out.jbrowse.gz
-       * The app will take one input and uncompress it
+       * For GWAS, we will compress manhattan.plot as manhattan.plot.tgz (done with EMMAX-0.0.4, MLM-0.0.4)
+       * For MAKER, we will compress jbrowse_out and jbrowse_out.jbrowse as jbrowse_out.jbrowse.tgz (done, MAKER-2.32)
+       * The app will take one input and uncompress it (done)
        * SciApps will handle generating the new URL and apache will redirect it
     * Use a php script to uncompress the file then redirect the URL?
       * https://stackoverflow.com/questions/11265914/how-can-i-extract-or-uncompress-gzip-file-using-php
