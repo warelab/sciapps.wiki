@@ -13,7 +13,7 @@
        * Need a way to prevent user submitting multiple jobs
        * For GWAS, we will compress manhattan.plot as manhattan.plot.tgz (done with EMMAX-0.0.4, MLM-0.0.4)
        * For MAKER, we will compress jbrowse_out and jbrowse_out.jbrowse as jbrowse_out.jbrowse.tgz (done, MAKER-2.32)
-         * Need to modify prokka-de?
+         * Need to modify prokka-de? Done with modification of Prokka-0.1.12
        * The app will take one input and uncompress it (done)
        * SciApps will handle generating the new URL and apache will redirect it
     * Use a php script to uncompress the file then redirect the URL?
