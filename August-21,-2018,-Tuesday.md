@@ -3,3 +3,4 @@
   * Also check the workflow table
   * Also make sure the buttons above these tables are fixed in place when being shrinked
   * Change the share a workflow dialog
+    * Then add a screenshot for copying workflow link
