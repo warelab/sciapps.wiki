@@ -1,4 +1,4 @@
 * To do
-  * Job table should keep the name column when shrinked
+  * Job table should keep the name column when being shrinked
   * Also check the workflow table
-  * Also make sure the buttons above these tables are fixed in place
+  * Also make sure the buttons above these tables are fixed in place when being shrinked
