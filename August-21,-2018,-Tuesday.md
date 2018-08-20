@@ -4,3 +4,4 @@
   * Also make sure the buttons above these tables are fixed in place when being shrinked (not easy to correct)
   * Change the 'share a workflow' dialog (done)
     * Then add a screenshot for copying workflow link (done with temporarily changes on de2.SciApps.org, already changed back)
+  * For GWAS, adopt Sorghum v3, add GBS pipeline, also consider Rice Galaxy CI
