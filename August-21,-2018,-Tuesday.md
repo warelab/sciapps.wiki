@@ -5,3 +5,4 @@
   * Change the 'share a workflow' dialog (done)
     * Then add a screenshot for copying workflow link (done with temporarily changes on de2.SciApps.org, already changed back)
   * For GWAS, adopt Sorghum v3, add GBS pipeline, also consider Rice Galaxy CI
+  * Couldn't access http://datacommons.cyverse.org/browse/iplant/home/shared/terraref
