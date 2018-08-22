@@ -3,6 +3,7 @@
   * Results are not archived and left on wildcat (avoid failing on large data)
   * The result folder name is added as metadata to the output that needs to be visualized
   * A direct link is constructed with the folder name
+  * Visualization job is submitted as soon as user decided to visualize a job and there are certain results that need interactive visualization
 * To do
   * Job table should keep the name column when being shrinked (not easy to correct)
   * Also check the workflow table (not easy to correct)
