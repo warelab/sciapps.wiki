@@ -8,3 +8,4 @@
      * Modify app versions (almost done)
      * Shorten output names for all apps?
   * Couldn't access http://datacommons.cyverse.org/browse/iplant/home/shared/terraref
+  * Truncate output filename in the history panel?
