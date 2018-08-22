@@ -1,3 +1,8 @@
+* Interactive visualization
+  * Created a unzip app to unzip multiple files
+  * Results are not archived and left on wildcat (avoid failing on large data)
+  * The result folder name is added as metadata to the output that needs to be visualized
+  * A direct link is constructed with the folder name
 * To do
   * Job table should keep the name column when being shrinked (not easy to correct)
   * Also check the workflow table (not easy to correct)
