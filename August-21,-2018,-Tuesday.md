@@ -17,3 +17,4 @@
   * Truncate output filename in the history panel?
   * Checkbox grayed out until click on 'i' icon in the History panel?
   * For user workflows, add time?, and reverse order (newer ones first)
+  * When a workflow is submitted, it takes a while for them to be registered. Seems like all get registered at once. Is there a way to start the first one? But the workflow works fine!
