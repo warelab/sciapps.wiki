@@ -16,3 +16,4 @@
   * Couldn't access http://datacommons.cyverse.org/browse/iplant/home/shared/terraref
   * Truncate output filename in the history panel?
   * Checkbox grayed out until click on 'i' icon in the History panel?
+  * For user workflows, add time?, and reverse order (newer ones first)
