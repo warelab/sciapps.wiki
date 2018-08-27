@@ -6,6 +6,7 @@
     * Liftover v1 to v3
     * Fixed multiple bugs related to compression
     * Need to update the visualization part for GWAS output once the platform is ready
+    * Need to rerun on public site once updated and update the link to nt5.log
     * Other things to consider
       * Implement GBS and compare with the liftover
       * Implement PLINK to construct a subset
