@@ -1,6 +1,6 @@
 * Interactive visualization
-  * Created a **vi** folder under results
-  * At runtime
+  * Created a **vi** folder under results (**vi2** for brie)
+   * At runtime
     * Created a job folder under **vi**
     * Uncompress the tgz file to the results/vi/job_folder with -C 
     * Provide the updated link for visualization
