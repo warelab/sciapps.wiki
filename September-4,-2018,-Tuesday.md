@@ -1,3 +1,6 @@
+* Issues
+  * FastQC
+    * Need to change output as fastqc.html
 * Interactive visualization
   * Created a **vi** folder under results (**vi2** for brie)
    * At runtime
