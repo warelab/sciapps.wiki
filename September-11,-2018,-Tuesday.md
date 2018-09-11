@@ -1,0 +1,16 @@
+* 'Larger' files not uncompressed correctly
+  * Though it works on brie but not on halcott
+  * Reason is that the system tries to uncompress before Agave transferred it
+  * Solutions
+    * Check file history to see whether 'staging_completed'
+      * Need to add code to agavedancer/lib/Agave/Client/IO.pm
+    * Add notification service, need more synchronization
+    * Switch to icommands then uncompress (better solution)
+* Other issues
+  * Add jobs output link to details
+    * Critical for debugging when a job fails
+  * Think about how to pull inputs with icommands with specified resource server?
+* Improvement
+  * Add 'normal' queue to our cluster to make it easy to switch
+  * Pre-stage genome index, build genome services for several genomes on TACC and CSHL
+  * Rewrite docs
