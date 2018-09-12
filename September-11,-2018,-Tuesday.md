@@ -12,6 +12,7 @@
   * Think about how to pull inputs with icommands with specified resource server?
   * Submitted time changes when job status changes to running?
   * Need to make job name shorter in History panel (messy when more than 20 jobs present. Since 2 takes more spaces than 1)
+  * Remove 'private' app, which is 'remote' in production.xml
 * Improvement
   * Add 'normal' queue to our cluster to make it easy to switch
   * Pre-stage genome index, build genome services for several genomes on TACC and CSHL
