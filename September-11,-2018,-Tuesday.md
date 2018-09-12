@@ -17,3 +17,7 @@
   * Add 'normal' queue to our cluster to make it easy to switch
   * Pre-stage genome index, build genome services for several genomes on TACC and CSHL
   * Rewrite docs
+    * Updated to step 4
+    * Need to modify the Association workflow, especially the visualization part
+    * Need to modify the Annotation tutorial, especially the visualization part
+    * Need to create new workflows, especially the association part
