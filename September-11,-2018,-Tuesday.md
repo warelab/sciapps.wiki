@@ -10,6 +10,7 @@
   * Add jobs output link to details
     * Critical for debugging when a job fails
   * Think about how to pull inputs with icommands with specified resource server?
+  * Submitted time changes when job status changes to running?
 * Improvement
   * Add 'normal' queue to our cluster to make it easy to switch
   * Pre-stage genome index, build genome services for several genomes on TACC and CSHL
