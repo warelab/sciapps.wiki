@@ -10,6 +10,7 @@
   * Data Store
     * Data transfer
       * Hack Agave staging with icommands by define inputs as iget_inputID
+      * Need a special parameter to handle archiving path
     * Galaxy/Globus
     * Charge/free
   * XSEDE
