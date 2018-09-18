@@ -9,6 +9,7 @@
 * Meeting with Nirav
   * Data Store
     * Data transfer
+      * Hack Agave staging with icommands by define inputs as iget_inputID
     * Galaxy/Globus
     * Charge/free
   * XSEDE
