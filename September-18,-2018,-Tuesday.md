@@ -4,7 +4,7 @@
     * Temporary files not deleted
 * Improvement to public sites
   * Add maintenance alert to header like imicrobe.us
-  * Resolve visualization issue when a user is not logging in
+  * Resolve visualization issue when a user is not logging in (done)
     * Remove authentication request?
 * Meeting with Nirav
   * Data Store
