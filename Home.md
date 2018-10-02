@@ -1,4 +1,5 @@
 Meeting minutes:
+* [October 2, 2018, Tuesday](https://github.com/warelab/sciapps/wiki/October-2,-2018,-Tuesday)
 * [September 25, 2018, Tuesday](https://github.com/warelab/sciapps/wiki/September-25,-2018,-Tuesday)
 * [September 18, 2018, Tuesday](https://github.com/warelab/sciapps/wiki/September-18,-2018,-Tuesday)
 * [September 11, 2018, Tuesday](https://github.com/warelab/sciapps/wiki/September-11,-2018,-Tuesday)
