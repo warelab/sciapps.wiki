@@ -1,4 +1,8 @@
 Meeting minutes:
+* [November 13, 2018, Tuesday](https://github.com/warelab/sciapps/wiki/November-13,-2018,-Tuesday)
+* [November 6, 2018, Tuesday](https://github.com/warelab/sciapps/wiki/November-6,-2018,-Tuesday)
+* [October 30, 2018, Tuesday](https://github.com/warelab/sciapps/wiki/October-30,-2018,-Tuesday)
+* October 23, 2018, Tuesday (Zhenyuan in KBase training)
 * [October 16, 2018, Tuesday](https://github.com/warelab/sciapps/wiki/October-16,-2018,-Tuesday)
 * October 9, 2018, Tuesday (ARPA-e meeting)
 * [October 2, 2018, Tuesday](https://github.com/warelab/sciapps/wiki/October-2,-2018,-Tuesday)
