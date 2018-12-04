@@ -1,4 +1,4 @@
-* Improving API for looping through a folder of folders
+* Improving API for looping through folders
   * Only define changed parameters or inputs
   * Combine workflowJob/new and workflowJob/run
 * Following endpoints are not provided since they are done at the Javascript level
