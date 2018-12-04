@@ -11,6 +11,7 @@
          * We can add QC step to build a workflow (QC --> Trimmomatic --> QC --> STAR_RSEM_quant)
          * Similar for Chipseq, etc
          * We need to enhance SciApps search ability or just add the metadata into the description?
+           * Add more search objects? 
 * Following endpoints are not provided since they are done at the Javascript level
   * API for building a workflow given an array of job ids (SciApps id?)
     * API for adding steps to a workflow?
