@@ -19,3 +19,10 @@
     * Make a 'to-be-released' folder under the maizecode folder
       * Move the data to the 'released' folder
       * Run QC+quant pipeline
+* EMS workflow
+  * Renamed chromosome name as 1,2,.. from chr1, chr2
+    * Yinping didn't do it
+    * We did it for being consistent with the annotation file (for viewing in the Genome Browser)
+  * bcftools view vs call (new version?)
+  * Keep contigs besides the 10 chromosomes?
+  
