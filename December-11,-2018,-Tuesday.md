@@ -25,4 +25,5 @@
     * We did it for being consistent with the annotation file (for viewing in the Genome Browser)
   * bcftools view vs call (new version?)
   * Keep contigs besides the 10 chromosomes?
+  * Test reproducibility with the small datasets
   
