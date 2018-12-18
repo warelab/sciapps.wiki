@@ -13,3 +13,18 @@
     * http://bergmanlab.genetics.uga.edu/?p=1072
     * http://bioinfo.umassmed.edu/bootstrappers/guides/main/python_get_sra_run_ids.html
   * Add SRR number to the metadata so that we can pull the data from NCBI
+* Modifications to the public site
+  * Change 'Load a workflow' page to handle loading multiple workflows
+  * So that we can load multiple workflows and perform 'combinational' downstream analysis
+* Steps for running through API
+  * curl -X POST -sk -H "user: lwang" -H "$tok" https://de.sciapps.org/workflowJob/new?runWorkflowJob=1 -F "fileToUpload=@test2.json" > testw.json
+  * To get workflow_id returned
+    * jq '.data.workflow_id' testw.json
+  * To get cleaned workflow json
+    * jq -c '.data.workflow' testw.json
+  * Create my.sql file
+    * insert into workflow (workflow_id, name, description, json) values("0a958127-55fc-48ea-8574-9e6b8185a65d", "testmaizecode", "test", 'workflow_json_output_from_above')
+  * mysql -u sciapps -p$PWD sciapps < my.sql (on halcott)
+    * Jobs are missing on the public site unless the job json file is grabbed after jobs are submitted to Agave
+      * Which won't take more than 5 minutes since MCrna app is simplified
+      * Ideally we will add API to the public site
