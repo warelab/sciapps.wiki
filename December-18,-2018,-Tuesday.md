@@ -17,6 +17,7 @@
   * Change 'Load a workflow' page to handle loading multiple workflows
   * So that we can load multiple workflows and perform 'combinational' downstream analysis
 * Steps for running through API
+  * tok="Authorization: Bearer 77f32c7173ebe6578df669ca449b0"
   * curl -X POST -sk -H "user: lwang" -H "$tok" https://de.sciapps.org/workflowJob/new?runWorkflowJob=1 -F "fileToUpload=@test2.json" > testw.json
     * {
     *   "wf_step_0:trait": "agave://data.iplantcollaborative.org/lwang/sci_data/height.txt",
@@ -29,6 +30,11 @@
   * Create my.sql file
     * insert into workflow (workflow_id, name, description, json) values("0a958127-55fc-48ea-8574-9e6b8185a65d", "testmaizecode", "test", 'workflow_json_output_from_above')
   * mysql -u sciapps -p$PWD sciapps < my.sql (on halcott)
-    * Jobs are missing on the public site unless the job json file is grabbed after jobs are submitted to Agave
-      * Which won't take more than 5 minutes since MCrna app is simplified
-      * Ideally we will add API to the public site
+    * Jobs are missing on the public site unless the job json file is grabbed after jobs are submitted to Agave,  which won't take more than 5 minutes since MCrna app is simplified, ideally we will add API to the public site
+      * curl -X GET -sk -H "user: lwang" -H "$tok" https://de.sciapps.org/workflow/0a958127-55fc-48ea-8574-9e6b8185a65d > testw.json
+      * jq -c '.data' testw.json
+      * Create my.sql file
+        * insert into workflow (workflow_id, name, description, json) values("0a958127-55fc-48ea-8574-9e6b8185a65d", "testmaizecode", "test", 'workflow_json_output_from_above')
+      * mysql -u sciapps -p$PWD sciapps -e'delete from workflow where workflow_id="0a958127-55fc-48ea-8574-9e6b8185a65d"'
+      * mysql -u sciapps -p$PWD sciapps < my.sql (on halcott)
+      * https://www.sciapps.org/?wf_id=0a958127-55fc-48ea-8574-9e6b8185a65d
