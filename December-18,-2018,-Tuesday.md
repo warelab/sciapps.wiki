@@ -18,6 +18,10 @@
   * So that we can load multiple workflows and perform 'combinational' downstream analysis
 * Steps for running through API
   * curl -X POST -sk -H "user: lwang" -H "$tok" https://de.sciapps.org/workflowJob/new?runWorkflowJob=1 -F "fileToUpload=@test2.json" > testw.json
+    * {
+    *   "wf_step_0:trait": "agave://data.iplantcollaborative.org/lwang/sci_data/height.txt",
+    *   "_derived_from": "5fb15c8f-0d38-4ec3-9b0e-392b59f08883"
+    *}
   * To get workflow_id returned
     * jq '.data.workflow_id' testw.json
   * To get cleaned workflow json
