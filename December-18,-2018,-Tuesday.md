@@ -38,3 +38,4 @@
       * mysql -u sciapps -p$PWD sciapps -e'delete from workflow where workflow_id="0a958127-55fc-48ea-8574-9e6b8185a65d"'
       * mysql -u sciapps -p$PWD sciapps < my.sql (on halcott)
       * https://www.sciapps.org/?wf_id=0a958127-55fc-48ea-8574-9e6b8185a65d
+        * Need to share the job with maizecode, unless the job is submitted by maizecode
