@@ -1,12 +1,12 @@
 * MaizeCode metadata example for B73LongRampage
   * [PRJNA438108](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA438108/)
-  * BioProject_PRJNA438108 (sra_project_id: PRJNA438108)
-    * BioSample1 (cultivar: B73; tissue: endosperm; replicate: 1)
-      * BioSample1Library1 (assay: Long RNA-Seq (LG))
+  * BioProject_PRJNA438108 (sra_project_id: PRJNA438108) --> LongRampage
+    * BioSample1 (cultivar: B73; tissue: endosperm; replicate: 1) --> endosperm_rep1
+      * BioSample1Library1 (assay: Long RNA-Seq (LG)) --> RNAseq
       * [Long RNA-Seq of Maize: B73 Endosperm Rep 1](https://www.ncbi.nlm.nih.gov/sra/SRX3804723[accn])
-        * 300282_S1_R1_001.fastq.gz
-        * 300282_S1_R1_001.fastq.gz
-      * BioSample1Library2 (assay: RAMPAGE (RM))
+        * 300282_S1_R1_001.fastq.gz --> endosperm_rep1_R1.fq.gz
+        * 300282_S1_R2_001.fastq.gz --> endosperm_rep1_R2.fq.gz
+      * BioSample1Library2 (assay: RAMPAGE (RM)) --> RAMPAGE
 * Goal to combine metadata to one 
   * Query SRA database with Sample name and BioProject ID to get SRR number?
     * https://www.biostars.org/p/121762/
