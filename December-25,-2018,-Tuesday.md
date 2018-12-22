@@ -1,3 +1,16 @@
 * Improvements
   * For job API, can we add job name, also to the interface?
-  * 
+  * Push API to the master branch
+    * For processing large scale of data locally
+    * For analyses that not necessary to be released
+  * Redesign 'load workflow' to allow load more than one workflow
+    * Use case 1: DE analysis
+    * Use case 2: QC of multiple workflows
+  * For MaizeCODE RNAseq, if one replicate QC failed
+    * We will need to rerun the QC
+    * Construct a new workflow
+    * Save the workflow
+    * Replace the "SciApps id" of the read1 of rep1
+    * Possible improvements
+      * Improve MCrna to quit early when an error occurs
+      * Turn off verbose outputs of all tools if possible otherwise hard to debug from the error file
