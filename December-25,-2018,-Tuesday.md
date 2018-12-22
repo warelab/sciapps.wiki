@@ -6,6 +6,8 @@
   * Redesign 'load workflow' to allow load more than one workflow
     * Use case 1: DE analysis
     * Use case 2: QC of multiple workflows
+    * Shall we rename 'load' as 'relaunch' in 'My workflows'?
+      * 'Visualization' actually can be used to load multiple workflows one by one to the History column
   * For MaizeCODE RNAseq, if one replicate QC failed
     * We will need to rerun the QC
     * Construct a new workflow
