@@ -1,5 +1,6 @@
 * Improvements
   * For job API, can we add job name, also to the interface?
+    * How do we push job name to workflows?
   * Push API to the master branch
     * For processing large scale of data locally
     * For analyses that not necessary to be released
