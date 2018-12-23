@@ -21,3 +21,10 @@
     * Possible improvements
       * Improve MCrna to quit early when an error occurs
       * Turn off verbose outputs of all tools if possible otherwise hard to debug from the error file
+  * Add data page for MaizeCode, NAM, etc
+    * For MaizeCode, just list the workflows owned(or created) by the maizecode user?
+    * Change 'Visualization' to 'Load' and 'Load' to 'Relaunch' (Apply to 'My workflows' as well)
+      * Also remove the code to display diagram (Apply to 'My workflows as well)
+      * So we can search and load several workflows to the History panel for DE!
+      * Also add a 'View Diagram' button to the top of the workflow forms?
+    * Think about adding more metadata (e.g. full tissue name, SRA, etc) to the workflow description in the automation script 
