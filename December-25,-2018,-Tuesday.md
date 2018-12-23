@@ -1,6 +1,9 @@
 * Improvements
-  * For job API, can we add job name, also to the interface?
-    * How do we push job name to workflows?
+  * For job API, can we add job name, also to the interface
+    * For the interface, replace email with user provided job name
+    * When not provided, use first input (without extensions, trim .XX.YY) + App name
+    * Change "App name" to "Job name" in the 'My jobs' table
+    * Add job name to API
   * Push API to the master branch
     * For processing large scale of data locally
     * For analyses that not necessary to be released
