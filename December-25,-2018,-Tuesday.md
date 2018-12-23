@@ -21,6 +21,10 @@
     * Possible improvements
       * Improve MCrna to quit early when an error occurs
       * Turn off verbose outputs of all tools if possible otherwise hard to debug from the error file
+      * Automate deletion of failed job through a combination of calling API and icommands
+        * Retrieve the job archive folder through Agave
+        * Delete the folder with icommands
+        * Delete the workflow and job from SciApps throgh SciApps API
   * Add data page for MaizeCode, NAM, etc
     * For MaizeCode, just list the workflows owned(or created) by the maizecode user?
     * Change 'Visualization' to 'Load' and 'Load' to 'Relaunch' (Apply to 'My workflows' as well)
