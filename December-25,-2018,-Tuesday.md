@@ -14,8 +14,8 @@
     * Shall we rename 'load' as 'relaunch' in 'My workflows'?
       * 'Visualization' actually can be used to load multiple workflows one by one to the History column
   * For MaizeCODE RNAseq, if one replicate QC failed
-    * We will need to rerun the QC
-    * Construct a new workflow
+    * We will need to automate the following QC
+    * Construct a new workflow after rerunning the failed step
     * Save the workflow
     * Replace the "SciApps id" of the read1 of rep1
     * Possible improvements
@@ -28,3 +28,4 @@
       * So we can search and load several workflows to the History panel for DE!
       * Also add a 'View Diagram' button to the top of the workflow forms?
     * Think about adding more metadata (e.g. full tissue name, SRA, etc) to the workflow description in the automation script 
+    * For processing large scale data, we may need to customize a jetstream image
