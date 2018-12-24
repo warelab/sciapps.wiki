@@ -28,6 +28,7 @@
         * Delete the workflow and job from SciApps throgh SciApps API
   * Add data page for MaizeCode, NAM, etc
     * For MaizeCode, just list the workflows owned(or created) by the maizecode user?
+    * We can add a piechart for statistics of the datasets and load as default?
     * Change 'Visualization' to 'Load' and 'Load' to 'Relaunch' (Apply to 'My workflows' as well)
       * Also remove the code to display diagram (Apply to 'My workflows as well)
       * So we can search and load several workflows to the History panel for DE!
