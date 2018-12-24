@@ -3,7 +3,7 @@
     * For the interface, replace email with user provided job name
     * When not provided, use first input (without extensions, trim .XX.YY) + App name
     * If no input, use App name
-    * For the diagram, use App name only?
+    * For the diagram and History, still use App name only?
     * Change "App name" to "Job name" in the 'My jobs' table
     * Add job name to API
   * Push API to the master branch
@@ -33,4 +33,5 @@
       * So we can search and load several workflows to the History panel for DE!
       * Also add a 'View Diagram' button to the top of the workflow forms?
     * Think about adding more metadata (e.g. full tissue name, SRA, etc) to the workflow description in the automation script 
+      * How about more complicated search?
     * For processing large scale data, we may need to customize a jetstream image
