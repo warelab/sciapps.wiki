@@ -1,5 +1,11 @@
 * Improvements
-  * For job API, can we add job name, also to the interface
+  * For job API, can we add job name, also to the interface?
+    * Conclusion is that we will only add 'job id' search to simplify locating the failed job
+      * We can find the failed job from the History column (e.g. missing outputs)
+      * We can get 'job id' from the 'i' icon
+      * We can search with the 'job id' to locate the failed job and delete it
+        * Make sure to relaunch another one before deletion
+        * Think about deleting the failed job directory before deleting the job to save storage
     * For the interface, replace email with user provided job name
     * When not provided, use first input (without extensions, trim .XX.YY) + App name
     * If no input, use App name
