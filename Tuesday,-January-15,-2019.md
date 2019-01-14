@@ -1,0 +1,10 @@
+* CyVerse URLs is slow for loading MaizeCode data
+  * Test was done on wormbase.org
+  * https://s3.amazonaws.com/wormbase-modencode/wiggle_binaries/TSS_Kruesi.Reverse.bw
+  * Amazon track: Misc, Transcription Start Sites, TSS (Kruesi) Reverse
+* MaizeCode test data
+  * https://data.sciapps.org/results/test/sig_pollen_rep1_R1.bw
+  * https://de.cyverse.org/anon-files/iplant/home/maizecode/sci_data/results/MCrna-0.0.1_27dc8dba-9356-4091-a549-bf18d4e3a76a/sig_pollen_rep1_R1.bw
+* Strategy
+  * Can we make the results folder on Halcott and put bw files in there when processing?
+  * Currently the folder is owned by apache user, need to sort out why
