@@ -14,3 +14,5 @@
 * About JBrowse
   * Can host multiple genomes without using Apollo
   * Need to change the config file
+* For Alignment
+  * We will need to ignore contigs and focus on pseudomolecular only
