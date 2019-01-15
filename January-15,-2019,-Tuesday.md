@@ -11,6 +11,7 @@
     * Or do it when the user is 'visualizing'? How do we know which genome it goes?
   * Currently the folder is owned by apache user, need to sort out why
   * Or we can do the transfer of BW files in a batch?
+  * We are not going to host users BW files, we are just going to host MaizeCODE BW files
 * About JBrowse
   * Can host multiple genomes without using Apollo
   * Need to change the config file
