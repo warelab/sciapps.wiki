@@ -16,4 +16,5 @@
   * Need to change the config file
 * For Alignment
   * We will need to ignore contigs and focus on pseudomolecular only
-  * This means we will change the genome index files and realign all results
+  * This means we will change the genome index files and realign all results 
+    * Or we will change the index but just filter the alignment file
