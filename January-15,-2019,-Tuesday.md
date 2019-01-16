@@ -7,6 +7,8 @@
   * https://data.sciapps.org/results/test/sig_pollen_rep1_R1.bw
   * https://de.cyverse.org/anon-files/iplant/home/maizecode/sci_data/results/MCrna-0.0.1_27dc8dba-9356-4091-a549-bf18d4e3a76a/sig_pollen_rep1_R1.bw
 * Strategy
+  * New CyVerse link is comparable to either AWS or local files
+    * replace `de.cyverse.org/anon-files` with `data.cyverse.org/dav-anon`
   * Can we make the results folder on Halcott and put BW files in there when the workflow is done?
     * Or do it when the user is 'visualizing'? How do we know which genome it goes?
   * Currently the folder is owned by apache user, need to sort out why
