@@ -17,6 +17,8 @@
 * About JBrowse
   * Can host multiple genomes without using Apollo
   * Need to change the config file
+  * https://data.sciapps.org/view2/?data=
+  * /var/www/html/jbrowse/JBrowse-1.12.1/
 * For Alignment
   * We will need to ignore contigs and focus on pseudomolecular only
   * This means we will change the genome index files and realign all results 
