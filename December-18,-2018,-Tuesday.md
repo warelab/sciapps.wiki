@@ -22,7 +22,7 @@
     * {
     *   "wf_step_0:trait": "agave://data.iplantcollaborative.org/lwang/sci_data/height.txt",
     *   "_derived_from": "5fb15c8f-0d38-4ec3-9b0e-392b59f08883"
-    *}
+    * }
   * To get workflow_id returned
     * jq '.data.workflow_id' testw.json
   * To get cleaned workflow json
