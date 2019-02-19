@@ -12,3 +12,4 @@
   * Workflow appeared in my workflow list but its empty
   * Currently only taking SciApps job_id, will add support for Agave id but just searching local database
     * Add Agave job to local database is dangerous since maizecode user not necessary has right to access the job
+  * Fixed and pushed to public site for building workflows from agave ids (assuming jobs are submitted on SciApps)
