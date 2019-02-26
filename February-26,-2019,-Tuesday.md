@@ -11,4 +11,6 @@
 * Encode Chipseq workflow
   * Failed with problemed data, some files are over 3 GB but some are less than 1 GB, why?
   * Testing with Sorghum data but Stampede2 is under maintenance today
-  
+* SciApps bugs
+  * Index of 0
+  * Workflow json with extra infos, can we remove them?  
