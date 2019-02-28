@@ -1,0 +1,10 @@
+* To be done for Maize meeting poster
+  * Add 'share' to data/MaizeCODE for getting workflow ids, then getting computational metadata
+  * Combine metadata from folders to read1 of rep1 file to display in Data Common landing page
+  * Add experiment description of each dataset to the MaizeCODE workflow page
+  * Poster
+    * Add screen-shot of data/MaizeCODE page (with dropping down menu, select one workflow, share)
+    * Add screen-shot of sharing window, workflow id
+    * Add screen-shot of Swagger API and retrieved workflow json given the id
+    * Add screen-shot of Data Common landing page with experimental metadata
+    * Maybe remove the SciApps paltform diagram and mention 'ready to compute' if too crowded?
