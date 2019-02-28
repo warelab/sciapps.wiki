@@ -7,5 +7,6 @@
     * Add screen-shot of sharing window, workflow id
     * Add screen-shot of Swagger API and retrieved workflow json given the id
     * Add screen-shot of Data Common landing page with experimental metadata
+    * Add screen-shot of Data Common page for MaizeCODE data (release the released folder)
     * Consider using some slides from 01.08.19_maizecode?
     * Maybe remove the SciApps paltform diagram and mention 'ready to compute' if too crowded?
