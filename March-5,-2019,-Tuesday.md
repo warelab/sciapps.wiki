@@ -1,5 +1,7 @@
-* To be done for Maize meeting poster
+* Done for Maize meeting poster
   * Add 'share' to data/MaizeCODE for getting workflow ids, then getting computational metadata
+
+* To be done for Maize meeting poster
   * Combine metadata from folders to read1 of rep1 file to display in Data Common landing page
   * Add experiment description of each dataset to the MaizeCODE workflow page (from NCBI SRA and add SRA id?)
   * Poster
