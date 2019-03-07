@@ -3,6 +3,11 @@
   * Also when tried to update through the Swagger interface, got an error saying that workflow is not updated
   * curl works fine
 
+* Chipseq workflow bugs/improvements
+  * Zhenyuan's chipseeker is not working, need to fix (We also updated R and re-installed the chipseeker package)
+  * Need to generate browser track signals and reduce number of bam outputs
+  * Need to rename the apps, create new app?
+
 * Done for the Maize meeting poster
   * Add 'share' to data/MaizeCODE for getting workflow ids, then getting computational metadata
   * Combine metadata from folders to read1 of rep1 file to display in Data Common landing page
