@@ -1,4 +1,9 @@
-* Done for Maize meeting poster
+* Workflow description bugs
+  * Trying to add descriptions to the MaizeCODE workflows but it will disappear once refreshed
+  * Also when tried to update through the Swagger interface, got an error saying that workflow is not updated
+  * curl works fine
+
+* Done for the Maize meeting poster
   * Add 'share' to data/MaizeCODE for getting workflow ids, then getting computational metadata
   * Combine metadata from folders to read1 of rep1 file to display in Data Common landing page
   * Add experiment description of each dataset to the MaizeCODE workflow page (from NCBI SRA and add SRA id?)
