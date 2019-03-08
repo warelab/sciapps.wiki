@@ -1,4 +1,8 @@
-* Workflow description bugs
+* Workflow update
+  * Can we update a workflow with more steps?
+  * Right now we are creating a new workflow but it's necessary to add more steps to workflows and update them while keeping the same workflow id (use case is MaizeCODE, we add peaks in addition to ground-level analysis)
+
+* Workflow description bugs (Fixed)
   * Trying to add descriptions to the MaizeCODE workflows but it will disappear once refreshed
   * Also when tried to update through the Swagger interface, got an error saying that workflow is not updated
   * curl works fine
