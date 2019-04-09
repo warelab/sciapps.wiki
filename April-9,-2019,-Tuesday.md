@@ -17,4 +17,7 @@
   * In the backend, the variable will be parsed and pushed to the metadata table and linked to the workflow
   * On the interface for MaizeCODE, we need a metadata button
   * Add SorghumBase, SB_
+* Add a file browsing page?
+  * Browser user's data in CyVerse Data Store (sci_data)
+  * support genome browser link
   
