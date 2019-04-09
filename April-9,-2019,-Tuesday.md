@@ -11,4 +11,10 @@
   * Tissues are all labeled as root, instead of root tip, intermediate root, lateral root
     * Could just take root tip as root
     * Add missing metadata (e.g. replicate number) to the library
+* Metadata
+  * Update API endpoints for workflow updates
+  * Pass the plist variable to API
+  * In the backend, the variable will be parsed and pushed to the metadata table and linked to the workflow
+  * On the interface for MaizeCODE, we need a metadata button
+  * Add SorghumBase, SB_
   
