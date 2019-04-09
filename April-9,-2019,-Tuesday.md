@@ -5,3 +5,10 @@
     * Agave apps can access the system via direct link
   * IGB integrated with the CyVerse Data Store via Agave
   * The new modules load will be just calling the new Singularity images
+* Metadata issues for Sorghum data
+  * Missing replicate number for each library
+  * RNAseq data is named as G3AHR1_R1, etc
+  * Tissues are all labeled as root, instead of root tip, intermediate root, lateral root
+    * Could just take root tip as root
+    * Add missing metadata (e.g. replicate number) to the library
+  
