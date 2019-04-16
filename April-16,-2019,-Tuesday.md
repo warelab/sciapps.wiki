@@ -8,3 +8,7 @@
   * Chain other metadata, e. g. organism (from parameter index), sample, publication, tutorial, etc
   * Add CMS page as a node to the graphical database 
   * Graphical database --> BRapi --> Visualization
+* Updates
+  * Can retrieve metadata from SciApps now, critical since authentication to CyVerse is no longer needed 
+  * Can add metadata link to workflow loading page so user can access metadata from a link
+  * Remove metadata button from the 'My workflows' page since its too crowded, but keep on Data page
