@@ -1,7 +1,8 @@
 * Search for MaizeCODE data
-  ** Search for 'B73 root' works
-  ** Search for 'B73 root RNAseq' does not
+  * Search for 'B73 root' works
+  * Search for 'B73 root RNAseq' does not
+  * Checking whether the bootstrap table search can be substituted
 * API
-  ** Workflow name starting with MC_
-  ** Keyword contains 'B73 root RNAseq' 
-  ** User name
+  * User needs to provide a user name, MaizeCODE, or SorghumBase to specify the searching region 
+  * Provide Keywords like 'B73 root RNAseq' which will be searched as 'B73+root+RNAseq'
+  * The API can be used to drive the search in the table interface
