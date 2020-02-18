@@ -2,6 +2,7 @@
   * GUI search
     * "A B" search A+B (replacing 'AorB' as default)
     * Search for the input file name is supported
+    * How about ""A B""?
   * Web API
     * "A+B"
     * Search for the input file name is also supported
