@@ -1,4 +1,5 @@
 Meeting minutes:
+* [Feburary 18, 2020, Tuesday](https://github.com/warelab/sciapps/wiki/Feburary-18,-2020,-Tuesday)
 * [Feburary 11, 2020, Tuesday](https://github.com/warelab/sciapps/wiki/Feburary-11,-2020,-Tuesday)
 * [Feburary 4, 2020, Tuesday](https://github.com/warelab/sciapps/wiki/Feburary-4,-2020,-Tuesday)
 * [July 11, 2019, Thursday](https://github.com/warelab/sciapps/wiki/July-11,-2019,-Thursday)
