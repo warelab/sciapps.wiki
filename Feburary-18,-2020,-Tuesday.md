@@ -1,10 +1,11 @@
-* Search
+* Search enhanced
   * GUI search
-    * "A B" search A+B
-    * Search for input file name is supported
+    * "A B" search A+B (replacing 'AorB' as default)
+    * Search for the input file name is supported
   * Web API
     * "A+B"
-    * Search for input file name is also supported
+    * Search for the input file name is also supported
+  * For both GUI and web API, we are not supporting 'AorB'
 * Annotation Scripts
   * gffread -T Zea_mays.AGPv4.33.gff3 -o Zea_mays.AGPv4.33.gtf
   * STAR --runMode genomeGenerate --runThreadN 16 --genomeDir Zea --genomeFastaFiles genome.fa --sjdbGTFfile annotation.gtf
