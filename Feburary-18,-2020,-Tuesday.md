@@ -8,7 +8,7 @@
 * Annotation Scripts
   * gffread -T Zea_mays.AGPv4.33.gff3 -o Zea_mays.AGPv4.33.gtf
   * STAR --runMode genomeGenerate --runThreadN 16 --genomeDir Zea --genomeFastaFiles genome.fa --sjdbGTFfile annotation.gtf
-  * ARGS="--outFileNamePrefix ${rb}. ${outFilterType} ${outFilterMultimapNmax} ${alignSJoverhangMin} ${alignSJDBoverhangMin} ${outFilterMismatchNmax} ${outFilterMismatchNoverReadLmax} ${alignIntronMin} ${alignIntronMax} ${alignMatesGapMax} ${outSAMunmapped} ${sjdbScore}"
+  * ARGS="--outFileNamePrefix ${rb}. ${outFilterType} ${outFilterMultimapNmax} ${alignSJoverhangMin} ${alignSJDBoverhangMin} ${outFilterMismatchNmax} ${outFilterMismatchNoverReadLmax} ${alignIntronMin} ${alignIntronMax} ${alignMatesGapMax} ${outSAMunmapped} ${sjdbScore} --quantMode TranscriptomeSAM GeneCounts"
   * STAR $ARGS --genomeDir $ref \
 	--readFilesIn $data_a $data_b \
 	--readFilesCommand zcat \
