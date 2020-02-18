@@ -14,7 +14,7 @@
 	--readFilesCommand zcat \
 	--runThreadN $numThread \
 	--outSAMattributes NH HI AS NM MD nM jM jI --limitBAMsortRAM 10000000000 --outSAMtype BAM SortedByCoordinate
-
+  * STAR encode option: https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf
 * Data
   * B73: /iplant/home/shared/maizecode/released/B73/Long_Rampage
   * NC350: /iplant/home/shared/maizecode/released/BC350/Long_Rampage
